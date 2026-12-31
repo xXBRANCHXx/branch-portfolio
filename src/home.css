@@ -363,3 +363,5 @@ svg { flex: none; }
   *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
   html { scroll-behavior: auto; }
 }
+.texs .tex-word { font-size: clamp(84px, 7.2vw, 124px); }
+@media (max-width: 760px) { .texs .tex-word { font-size: 110px; } }
