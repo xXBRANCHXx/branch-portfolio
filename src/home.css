@@ -70,7 +70,7 @@ svg { flex: none; }
 .hero-right { justify-self: end; width: min(300px, 100%); }
 .stats > div { display: flex; flex-direction: row-reverse; justify-content: flex-end; align-items: center; gap: 22px; padding: 16px 0; border-bottom: 1px solid rgba(255, 255, 255, .16); }
 .stats > div:last-child { border-bottom: 0; }
-.stats dd { font-family: var(--display); font-size: 64px; line-height: .8; color: var(--red-text); min-width: 28px; }
+.stats dd { font-family: var(--display); font-size: 64px; line-height: .8; color: var(--text); min-width: 28px; }
 .stats dt { font-size: 14px; color: #c2c2c2; max-width: 18ch; line-height: 1.4; }
 
 /* ---------- Section frame ---------- */
