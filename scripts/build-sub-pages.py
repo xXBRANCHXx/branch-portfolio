@@ -1,6 +1,7 @@
 # Writes work/index.html, about/index.html and process/index.html (run: python3 scripts/build-sub-pages.py, after editing index.html's contact section or fonts).
 import re, sys
-root='/home/user/branch-portfolio'
+import os
+root=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 home=open(f'{root}/index.html').read()
 contact=home[home.index('  <section class="contact" id="contact"'):home.index('</footer>')+len('</footer>')]
 fonts=home[home.index('<!-- fonts:start'):home.index('<!-- fonts:end -->')+len('<!-- fonts:end -->')]
@@ -108,9 +109,12 @@ for i,(slug,name,dom,img,w,h,alt,lede,more,scope) in enumerate(work):
         </a>
       </li>
 '''
-page('work','Work · Branch Vincent','Websites, products and software by Branch Vincent for ZERO, Ezkart, Easy Solutions, Jenang Gemi and Royal Syrup.',f'''  <section class="page-hero" aria-labelledby="page-title">
-    <h1 class="page-title" id="page-title">Work</h1>
-    <p class="page-lead">Five Indonesian brands, from a zero-calorie syrup to a commerce platform. Each one started with a website and most grew into the software the business runs on.</p>
+page('work','Work · Branch Vincent','Websites, products and software by Branch Vincent for ZERO, Ezkart, Easy Solutions, Jenang Gemi and Royal Syrup.',f'''  <section class="page-hero page-hero-split" aria-labelledby="page-title">
+    <div>
+      <h1 class="page-title" id="page-title">Work</h1>
+      <p class="page-lead">Five Indonesian brands, from a zero-calorie syrup to a commerce platform. Each one started with a website and most grew into the software the business runs on.</p>
+    </div>
+    <div class="page-art reveal"><img src="assets/art-toggle.webp" alt="" width="864" height="540" decoding="async"></div>
   </section>
 
   <section class="block" aria-label="Projects">
@@ -136,7 +140,7 @@ page('about','About · Branch Vincent','Branch Vincent is a designer and softwar
       <p class="page-lead">Branch Vincent is a designer and software developer in Yogyakarta, Indonesia, and co-founder of the software studio Radish Labs. He learned to build software the practical way: as the only person in marketing, every landing page he wanted to advertise was one he had to build himself.</p>
     </div>
     <div class="page-art reveal">
-      <img src="assets/art-computer.webp" alt="A red retro computer with a keyboard and mouse" width="1000" height="977" decoding="async">
+      <img src="assets/art-cursor.webp" alt="" width="634" height="546" decoding="async">
     </div>
   </section>
 
@@ -211,9 +215,12 @@ principles=[('Fix the process first','A broken process is fixed before it’s au
  ('Talk to the builders','No account manager in the middle. Whoever answers a message already knows the project.')]
 pr=''.join(f'''      <li class="reveal" style="--d:{(k%3)*70}ms"><h3>{t}</h3><p>{d}</p></li>\n''' for k,(t,d) in enumerate(principles))
 tools=['Gmail','Outlook','Slack','WhatsApp','Google Sheets','Excel','Notion','Airtable','Google Drive','Postgres','Stripe','QuickBooks','Xero','Shopify','HubSpot','Salesforce','Zapier','n8n','Make']
-page('process','Process · Branch Vincent','How Branch Vincent and Radish Labs take a project from the first call to launch and support, in five steps.',f'''  <section class="page-hero" aria-labelledby="page-title">
-    <h1 class="page-title" id="page-title">Process</h1>
-    <p class="page-lead">Every project runs in the same five steps. It starts by sitting with the team to see where the hours go, and the people who map the work are the ones who build it.</p>
+page('process','Process · Branch Vincent','How Branch Vincent and Radish Labs take a project from the first call to launch and support, in five steps.',f'''  <section class="page-hero page-hero-split" aria-labelledby="page-title">
+    <div>
+      <h1 class="page-title" id="page-title">Process</h1>
+      <p class="page-lead">Every project runs in the same five steps. It starts by sitting with the team to see where the hours go, and the people who map the work are the ones who build it.</p>
+    </div>
+    <div class="page-art reveal"><img src="assets/art-stack.webp" alt="" width="936" height="626" decoding="async"></div>
   </section>
 
   <section class="block" aria-label="The five steps">
