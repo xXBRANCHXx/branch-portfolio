@@ -173,8 +173,10 @@ svg { flex: none; }
 /* ---------- Motion ---------- */
 .motion .hero-word span { transform: translateY(102%); opacity: 0; }
 .motion .hero.is-in .hero-word span { transform: none; opacity: 1; transition: transform 1.3s var(--ease-out), opacity .8s ease; transition-delay: calc(var(--i) * 55ms); }
-.motion .hero-photo img { opacity: 0; transform: translateY(40px) scale(1.03); }
-.motion .hero.is-in .hero-photo img { opacity: 1; transform: none; transition: opacity 1.4s ease .35s, transform 1.8s var(--ease-out) .35s; }
+/* The portrait never goes see-through (the red word would show through the face). It starts as a
+   black silhouette cut out of the rising letters, then the light comes up on it. */
+.motion .hero-photo img { filter: contrast(1.05) brightness(0); transform: scale(1.04); transform-origin: 50% 100%; }
+.motion .hero.is-in .hero-photo img { filter: contrast(1.05) brightness(.9); transform: none; transition: filter 1.6s cubic-bezier(.45, 0, .25, 1) .7s, transform 2.4s var(--ease-out) .2s; }
 .motion .hero-name .line > span { transform: translateY(105%); }
 .motion .hero.is-in .hero-name .line > span { transform: none; transition: transform 1.1s var(--ease-out) .55s; }
 .motion .hero.is-in .hero-name .line + .line > span { transition-delay: .65s; }
