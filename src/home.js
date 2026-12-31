@@ -78,3 +78,20 @@ window.addEventListener('scroll', () => {
 onScroll();
 
 initTransitions();
+
+/* Skills: each chip tells where that experience came from */
+const story = document.querySelector('.skill-story');
+if (story) {
+  const chips = [...document.querySelectorAll('.chip')];
+  const hint = document.querySelector('.skills-hint');
+  chips.forEach((chip) => chip.addEventListener('click', () => {
+    const on = chip.getAttribute('aria-pressed') !== 'true';
+    chips.forEach((c) => c.setAttribute('aria-pressed', 'false'));
+    if (!on) { story.hidden = true; if (hint) hint.hidden = false; return; }
+    chip.setAttribute('aria-pressed', 'true');
+    story.querySelector('.skill-name').textContent = chip.textContent;
+    story.querySelector('.skill-text').textContent = chip.dataset.story;
+    story.hidden = false; if (hint) hint.hidden = true;
+    story.classList.remove('is-new'); void story.offsetWidth; story.classList.add('is-new');
+  }));
+}

@@ -166,7 +166,7 @@
       <span style="--i:0">P</span><span style="--i:1">O</span><span style="--i:2">R</span><span style="--i:3">T</span><span style="--i:4">F</span><span style="--i:5">O</span><span style="--i:6">L</span><span style="--i:7">I</span><span style="--i:8">O</span>
     </p>
     <div class="hero-photo" data-parallax>
-      <img src="assets/portrait-cut.webp" alt="Black and white portrait of Branch Vincent in a white shirt" width="640" height="800" fetchpriority="high">
+      <img srcset="assets/portrait-cut-640.webp 640w, assets/portrait-cut.webp 1280w" sizes="(max-width: 760px) 92vw, 46vw" src="assets/portrait-cut.webp" alt="Black and white portrait of Branch Vincent in a white shirt" width="1280" height="1600" fetchpriority="high">
     </div>
 
     <div class="hero-left">
@@ -189,6 +189,41 @@
   </section>
 
   <!-- WORK -->
+  <!-- WHAT HE DOES -->
+  <section class="block" id="does" aria-labelledby="does-title">
+    <div class="block-head">
+      <h2 id="does-title">What he does</h2>
+      <span class="rule" aria-hidden="true"></span>
+    </div>
+    <p class="block-lead reveal">Branch works across the whole job: how a product looks, the code that makes it run, and the studio that keeps it running after launch. Most clients get all three from one person, which is why the work ships quickly and holds together.</p>
+    <ol class="texs">
+      <li class="reveal" style="--d:0ms">
+        <a class="tex" href="work/">
+          <span class="tex-media"><img src="assets/origami-paper.webp" alt="A portrait of Branch drawn half as a photo and half as a line sketch" width="1162" height="1135" loading="lazy" decoding="async" style="object-position:50% 40%"></span>
+          <span class="tex-label">01 / DESIGN</span>
+          <span class="tex-block" aria-hidden="true"><span class="tex-num">01</span></span>
+          <span class="tex-copy"><span class="tex-title">Design</span><span class="tex-text">Interfaces, brands and the small details that decide how a product feels to use.</span><span class="tex-link">See the work <svg viewBox="0 0 40 12" aria-hidden="true"><path d="M0 6h38M33 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></span>
+        </a>
+      </li>
+      <li class="reveal" style="--d:90ms">
+        <a class="tex" href="process/">
+          <span class="tex-media"><img src="assets/laptop.webp" alt="Hands typing code on a laptop" width="712" height="872" loading="lazy" decoding="async" style="object-position:40% 40%"></span>
+          <span class="tex-label">02 / BUILD</span>
+          <span class="tex-block" aria-hidden="true"><span class="tex-num">02</span></span>
+          <span class="tex-copy"><span class="tex-title">Build</span><span class="tex-text">Front end, back end, admin dashboards and the automations that connect them.</span><span class="tex-link">How a project runs <svg viewBox="0 0 40 12" aria-hidden="true"><path d="M0 6h38M33 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></span>
+        </a>
+      </li>
+      <li class="reveal" style="--d:180ms">
+        <a class="tex" href="about/">
+          <span class="tex-media"><img src="assets/portrait.webp" alt="Black and white portrait of Branch Vincent" width="1080" height="1350" loading="lazy" decoding="async" style="object-position:50% 25%"></span>
+          <span class="tex-label">03 / STUDIO</span>
+          <span class="tex-block" aria-hidden="true"><span class="tex-num">03</span></span>
+          <span class="tex-copy"><span class="tex-title">Radish Labs</span><span class="tex-text">The software studio he co-owns, building tools that businesses run on every day.</span><span class="tex-link">His story <svg viewBox="0 0 40 12" aria-hidden="true"><path d="M0 6h38M33 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></span>
+        </a>
+      </li>
+    </ol>
+  </section>
+
   <section class="block" id="work" aria-labelledby="work-title">
     <div class="block-head">
       <h2 id="work-title">Selected projects</h2>
@@ -253,11 +288,47 @@
         <li class="reveal" style="--d:160ms"><strong>Solo developer</strong><span>Ezkart</span></li>
         <li class="reveal" style="--d:240ms"><strong>Graphics, then a marketing team of one</strong><span>ZERO · where it all started</span></li>
       </ul>
-      <ul class="chips reveal" aria-label="Skills">
-        <li>Interface design</li><li>Creative direction</li><li>UI / UX</li><li>Front end</li>
-        <li>Back-end systems</li><li>Admin dashboards</li><li>APIs &amp; webhooks</li><li>Automation</li>
-        <li>AI-assisted dev</li><li>DNS &amp; hosting</li><li>Branding</li><li>3D</li>
-      </ul>
+      <div class="skills reveal">
+        <p class="skills-hint">Pick a skill to see where it came from.</p>
+        <ul class="chips" aria-label="Skills">
+          <li><button type="button" class="chip" aria-pressed="false" data-story="Every screen of ZERO’s websites and admin panel, Ezkart’s storefront and builder, and now the client work at Radish Labs.">Interface design</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" data-story="As ZERO’s CMO he set the direction for its rebrand: the look, the campaigns and the website that carried it.">Creative direction</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" data-story="Learned by watching ZERO’s team and customers use what he built, then fixing whatever slowed them down. It is now the first step of every Radish Labs project.">UI / UX</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" data-story="It started with landing pages for ZERO’s own ads, because as the only marketer nobody else could build them. Then came full sites for ZERO, Easy Solutions, Jenang Gemi and Royal Syrup.">Front end</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" data-story="ZERO kept needing more than pages, so he built the systems behind them, like the single catalog feed its shops run on. Ezkart followed, with Branch as its solo developer.">Back-end systems</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" data-story="The first was an admin panel for ZERO’s campaigns. Since then, dashboards have become a core part of what Radish Labs builds for teams.">Admin dashboards</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" data-story="Connecting ZERO’s shops to one catalog and wiring Ezkart to the services a store depends on meant learning how systems talk to each other.">APIs &amp; webhooks</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" data-story="Replacing copy-and-paste work at ZERO with software that does it automatically. That idea became Radish Labs’ main offer.">Automation</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" data-story="AI tools let him ship in about half the usual time. The vision and the decisions stay his.">AI-assisted dev</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" data-story="Launching every site himself meant handling domains, DNS and deploys too, including this portfolio on radishlabs.id.">DNS &amp; hosting</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" data-story="He started as the graphics guy at ZERO and went on to lead its rebrand, then brought the same eye to the brands he builds sites for.">Branding</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" data-story="Learned alongside graphic design, and still part of his toolkit for visuals.">3D</button></li>
+        </ul>
+        <div class="skill-story" aria-live="polite" hidden><h3 class="skill-name"></h3><p class="skill-text"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFF SCREEN -->
+  <section class="block" id="offscreen" aria-labelledby="off-title">
+    <div class="block-head">
+      <h2 id="off-title">Off screen</h2>
+      <span class="rule" aria-hidden="true"></span>
+    </div>
+    <div class="off-grid">
+      <a class="tex tex-wide reveal" href="about/">
+        <span class="tex-media"><img src="assets/cowboy.webp" alt="Branch in a cowboy hat by a waterfall" width="520" height="780" loading="lazy" decoding="async" style="object-position:50% 22%"></span>
+        <span class="tex-label">04 / OFF SCREEN</span>
+        <span class="tex-block" aria-hidden="true"><span class="tex-num">04</span></span>
+        <span class="tex-copy"><span class="tex-title">Away from the desk</span><span class="tex-text">Waterfalls, old motorcycles and mountain roads.</span><span class="tex-link">More about Branch <svg viewBox="0 0 40 12" aria-hidden="true"><path d="M0 6h38M33 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></span>
+      </a>
+      <dl class="off-facts reveal" style="--d:90ms">
+        <div><dt>Grew up</dt><dd>In the U.S. until he was eight, then moved to Indonesia</dd></div>
+        <div><dt>Based in</dt><dd>Yogyakarta, Indonesia</dd></div>
+        <div><dt>Speaks</dt><dd>English and Indonesian</dd></div>
+        <div><dt>Started as</dt><dd>The graphics guy at ZERO</dd></div>
+        <div><dt>Now</dt><dd>Co-running Radish Labs, and still making things in 3D</dd></div>
+      </dl>
     </div>
   </section>
 
@@ -284,7 +355,7 @@
         <blockquote><p>Good software isn’t just how it looks. It’s how it works for the people using it.</p></blockquote>
         <p class="statement-sub">Radish Labs builds the software that does the copying.</p>
       </div>
-      <img class="statement-art reveal" style="--d:120ms" src="assets/art-keys.webp" alt="Two black keyboard keys, C and V, on red" width="1200" height="939" loading="lazy" decoding="async">
+      <img class="statement-art reveal" style="--d:120ms" src="assets/art-keys.webp" alt="Two black keyboard keys, C and V, on red" width="1180" height="845" loading="lazy" decoding="async">
     </div>
   </section>
 
