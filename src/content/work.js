@@ -39,7 +39,7 @@ export const projects = [
     tour: {
       desktop: true,
       slides: ['Home', 'Product line', 'Catalog', 'Reviews wall'],
-      alt: ['The zerofoods.id home page: “Sweetness, minus sugar.” beside a ZERO Plain bottle', 'The product line section on black: syrup, drops and maple topping cards', 'The catalog page: “Choose Your ZERO.” with syrup, drops and maple topping', 'Customer reviews in two rows of cards'],
+      alt: ['The zerofoods.id home page: “Sweetness, minus sugar.” beside a ZERO Plain bottle', 'The product line section: “Three Formats. One Shared Goal.” with syrup, drops and maple topping cards', 'The catalog page: “Choose Your ZERO.” with syrup, drops and maple topping', 'Customer reviews in two rows of cards'],
     },
     built: [
       { title: 'A home page that moves', text: 'A loading counter, a tagline marquee, a two-row reviews wall and a pinned section that pulls the product line apart as you scroll, with smooth scrolling throughout.' },
