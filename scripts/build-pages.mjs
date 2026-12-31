@@ -400,6 +400,7 @@ writeFileSync(join(root, '404.html'), notFound());
 // Each page also names its main image, so the portrait can show up for an image search of the name.
 const urls = [
   { loc: site.url, image: `${site.url}assets/portrait.jpg` },
+  ...['work', 'about', 'process'].map((pg) => ({ loc: `${site.url}${pg}/`, image: `${site.url}assets/portrait.jpg` })),
   ...projects.map((p) => ({ loc: `${site.url}work/${p.slug}/`, image: `${site.url}assets/work/${p.slug}/cover.webp` })),
 ];
 writeFileSync(join(root, 'public', 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>

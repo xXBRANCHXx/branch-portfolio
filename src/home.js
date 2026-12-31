@@ -2,7 +2,9 @@
 // parallax on the PORTFOLIO word and the portrait, and the page-to-page zoom into case studies.
 import { prepareCount, countUp } from './modules/count.js';
 import { initTransitions } from './modules/transitions.js';
-import { reducedMotion } from './modules/util.js';
+import { reducedMotion, enterProgress } from './modules/util.js';
+import { initSand } from './modules/sand.js';
+import { initCopy } from './modules/interactions.js';
 
 const root = document.documentElement;
 const year = document.getElementById('year');
@@ -12,6 +14,10 @@ const motion = !root.classList.contains('no-motion') && !reducedMotion() && 'Int
 root.classList.add('js-live', 'has-js');
 
 const hero = document.querySelector('.hero');
+
+// Contact: the Email me / LinkedIn box that fills with sand, and the copy button (same as the case studies).
+initCopy();
+document.querySelectorAll('[data-sand]').forEach((el) => initSand(el));
 
 try {
   if (motion) {
@@ -30,7 +36,7 @@ try {
     const fonts = document.fonts && document.fonts.ready
       ? Promise.race([document.fonts.ready, new Promise((r) => setTimeout(r, 900))])
       : Promise.resolve();
-    fonts.then(() => requestAnimationFrame(() => {
+    if (hero) fonts.then(() => requestAnimationFrame(() => {
       hero.classList.add('is-in');
       setTimeout(() => document.querySelectorAll('.stats [data-count]').forEach((el) => countUp(el, { duration: 1600 })), 1000);
     }));
@@ -48,6 +54,8 @@ const header = document.getElementById('site-header');
 const progress = document.querySelector('.progress');
 const word = hero && hero.querySelector('.hero-word');
 const photo = hero && hero.querySelector('.hero-photo');
+const contact = document.querySelector('.contact');
+const contactImg = contact && contact.querySelector('.contact-bg img');
 let ticking = false;
 const onScroll = () => {
   ticking = false;
@@ -58,6 +66,10 @@ const onScroll = () => {
   if (root.classList.contains('motion') && hero && y < hero.offsetHeight * 1.2) {
     if (word) word.style.translate = `0 ${(y * 0.28).toFixed(1)}px`;
     if (photo) photo.style.translate = `0 ${(y * 0.1).toFixed(1)}px`;
+  }
+  if (root.classList.contains('motion') && contactImg) {
+    const e = enterProgress(contact.getBoundingClientRect(), window.innerHeight, 0.2);
+    contactImg.style.setProperty('--zoom', (1.18 - 0.18 * e).toFixed(4));
   }
 };
 window.addEventListener('scroll', () => {
