@@ -211,12 +211,11 @@ export const projects = [
     ],
     quote: { text: 'Local prices, imported quality.', original: 'Harga lokal, kualitas impor.', source: 'Home page headline, royalsyrup.id' },
     gallery: [
-      { type: 'img', file: 'strawberry', w: 900, h: 1213, size: 'half', alt: 'A one-liter bottle of Royal Strawberry syrup with strawberries and a milk splash' },
-      { type: 'img', file: 'hazelnut', w: 900, h: 1135, size: 'half', alt: 'A one-liter bottle of Royal Hazelnut syrup with a chocolate splash and hazelnuts' },
-      { type: 'img', file: 'choco', w: 1100, h: 806, size: 'half', alt: 'The Choco Powder Series banner with two chocolate powder pouches' },
-      { type: 'img', file: 'matcha', w: 1100, h: 796, size: 'half', alt: 'The Matcha Powder Series banner with two matcha powder pouches' },
+      { type: 'img', file: 'site-catalog', w: 1440, h: 900, size: 'half', alt: 'The catalog page of royalsyrup.id: Koleksi Lengkap Royal, beside a Royal Premium Syrup shirt' },
+      { type: 'img', file: 'site-concentrate', w: 1440, h: 900, size: 'half', alt: 'The home page section on concentration: Konsistensi & Konsentrasi, beside a gloved hand pouring a bottle' },
+      { type: 'img', file: 'site-sugar-free', w: 1440, h: 900, size: 'half', alt: 'The Sugar-Free Series section: Manis Tanpa Kompromi, beside a bottle of sugar-free Cocopandan syrup' },
+      { type: 'img', file: 'site-about', w: 1440, h: 900, size: 'half', alt: 'The about page of royalsyrup.id: Tentang Kami, with the Royal crown logo' },
     ],
-    galleryCaption: 'Royal’s syrups and drink powders.',
     stack: ['Squarespace', 'Indonesian copywriting', 'WhatsApp contact links'],
   },
 ];
