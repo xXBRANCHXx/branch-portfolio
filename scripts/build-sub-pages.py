@@ -191,15 +191,7 @@ page('about','About · Branch Vincent','Branch Vincent is a designer and softwar
     </div>
   </section>
 
-  <section class="block" aria-labelledby="off-title">
-    <h2 id="off-title">Off screen</h2>
-    <ul class="photos">
-      <li class="reveal"><picture><source srcset="assets/cowboy.webp" type="image/webp"><img src="assets/cowboy.jpg" alt="Branch Vincent in a cowboy hat by a waterfall" width="520" height="780" loading="lazy" decoding="async"></picture></li>
-      <li class="reveal" style="--d:80ms"><picture><source srcset="assets/moto.webp" type="image/webp"><img src="assets/moto.jpg" alt="Film photo of a classic motorcycle" width="743" height="212" loading="lazy" decoding="async"></picture></li>
-      <li class="reveal" style="--d:160ms"><picture><source srcset="assets/cactus.webp" type="image/webp"><img src="assets/cactus.jpg" alt="Film photo of a cactus and a lit cigarette" width="502" height="222" loading="lazy" decoding="async"></picture></li>
-      <li class="reveal" style="--d:240ms"><picture><source srcset="assets/road.webp" type="image/webp"><img src="assets/road.jpg" alt="A mountain road seen through a car windshield" width="226" height="242" loading="lazy" decoding="async"></picture></li>
-    </ul>
-  </section>
+  
 ''')
 
 # ---------------- PROCESS ----------------
