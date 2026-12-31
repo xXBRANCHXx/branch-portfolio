@@ -56,8 +56,8 @@ svg { flex: none; }
 .hero-word span { display: block; }
 .hero-photo { position: absolute; z-index: -1; left: 50%; bottom: 0; width: min(46vw, 720px); transform: translateX(-46%); pointer-events: none; }
 .hero-photo img { width: 100%; filter: contrast(1.05) brightness(.9);
-  -webkit-mask-image: linear-gradient(180deg, #000 58%, transparent 96%), linear-gradient(270deg, transparent 0%, #000 16%); -webkit-mask-composite: source-in;
-          mask-image: linear-gradient(180deg, #000 58%, transparent 96%), linear-gradient(270deg, transparent 0%, #000 16%); mask-composite: intersect; }
+  -webkit-mask-image: linear-gradient(180deg, #000 42%, rgba(0,0,0,.55) 72%, transparent 98%), linear-gradient(90deg, transparent 0%, #000 14%, #000 80%, transparent 100%); -webkit-mask-composite: source-in;
+          mask-image: linear-gradient(180deg, #000 42%, rgba(0,0,0,.55) 72%, transparent 98%), linear-gradient(90deg, transparent 0%, #000 14%, #000 80%, transparent 100%); mask-composite: intersect; }
 .hero-left { max-width: 420px; position: relative; }
 .hello { font-family: var(--script); font-size: clamp(48px, 5vw, 76px); line-height: 1; color: var(--text); margin-bottom: -8px; transform: rotate(-4deg); transform-origin: 0 100%; }
 .hero-name { font-family: var(--display); font-weight: 400; font-size: clamp(110px, 12.5vw, 190px); line-height: .84; letter-spacing: .01em; text-shadow: 0 6px 40px rgba(0, 0, 0, .55); }
