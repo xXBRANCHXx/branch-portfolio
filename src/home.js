@@ -32,20 +32,28 @@ try {
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
     document.querySelectorAll('.reveal, .steps').forEach((el) => io.observe(el));
 
-    // The hero plays once the display font is in, so the giant word never jumps.
-    const fonts = document.fonts && document.fonts.ready
-      ? Promise.race([document.fonts.ready, new Promise((r) => setTimeout(r, 900))])
-      : Promise.resolve();
-    if (hero) fonts.then(() => requestAnimationFrame(() => {
-      hero.classList.add('is-in');
-      setTimeout(() => document.querySelectorAll('.stats [data-count]').forEach((el) => countUp(el, { duration: 1600 })), 1000);
-    }));
+    // A quick loader holds the page until the display font and the portrait are ready (capped),
+    // so the hero is complete when it lifts. Then only the side text and the red word move.
+    const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+    const fonts = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+    const portrait = hero && hero.querySelector('.hero-photo img');
+    const img = portrait && portrait.decode ? portrait.decode().catch(() => {}) : Promise.resolve();
+    const ready = Promise.race([Promise.all([fonts, img, wait(350)]), wait(2500)]);
+    if (hero) ready.then(() => {
+      root.classList.add('is-loaded');
+      setTimeout(() => requestAnimationFrame(() => {
+        hero.classList.add('is-in');
+        setTimeout(() => document.querySelectorAll('.stats [data-count]').forEach((el) => countUp(el, { duration: 1400 })), 500);
+      }), 220);
+    });
   } else {
     root.classList.remove('motion');
+    root.classList.add('is-loaded');
     if (hero) hero.classList.add('is-in');
   }
 } catch (err) {
   root.classList.remove('motion');
+  root.classList.add('is-loaded');
   console.error(err);
 }
 

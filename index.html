@@ -114,6 +114,7 @@
       try { from = from ? new URL(from, location.href).pathname : ''; } catch (err) { from = ''; }
       var vt = e.viewTransition;
       if (!vt) return;
+      d.classList.add('is-loaded');
       d.setAttribute('data-vt', 'out');
       var target = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
       if (target) target.scrollIntoView({ behavior: 'instant' });
@@ -140,11 +141,26 @@
     } catch (e) {}
   })();
 </script>
+<style>
+  /* Quick loader: painted with the first frame, lifted once the hero's font and portrait are ready. */
+  .loader { display: none; }
+  .has-js .loader { display: grid; position: fixed; inset: 0; z-index: 1000; place-items: center; background: #0a0a0b; transition: opacity .35s ease, visibility 0s linear .35s; }
+  .loader-in { width: min(220px, 50vw); display: grid; gap: 14px; justify-items: center; }
+  .loader-name { font: 400 44px/1 'Six Caps', 'Arial Narrow', sans-serif; letter-spacing: .04em; color: #f4f1ec; }
+  .loader-bar { width: 100%; height: 2px; background: rgba(255, 255, 255, .12); overflow: hidden; }
+  .loader-bar i { display: block; height: 100%; background: #e0141c; transform-origin: 0 50%; animation: loaderBar 1.2s cubic-bezier(.2, .7, .2, 1) both; }
+  .is-loaded .loader-bar i { animation-duration: .25s; }
+  @keyframes loaderBar { from { transform: scaleX(0); } to { transform: scaleX(.92); } }
+  .is-loaded .loader-bar i { transform: scaleX(1); animation: none; transition: transform .2s ease; }
+  .is-loaded .loader, .no-motion .loader, html[data-vt] .loader { opacity: 0; visibility: hidden; }
+  .no-motion .loader, html[data-vt] .loader { display: none; }
+</style>
 <!-- Opt in to page-to-page transitions here, not only in the stylesheet: Chrome decides when it reaches <body>. -->
 <style>@view-transition { navigation: auto; }</style>
 <link rel="stylesheet" href="./src/home.css">
 </head>
 <body>
+<div class="loader" aria-hidden="true"><div class="loader-in"><span class="loader-name">Branch Vincent</span><span class="loader-bar"><i></i></span></div></div>
 <a class="skip" href="#main">Skip to content</a>
 <div class="progress" aria-hidden="true"></div>
 
