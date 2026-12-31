@@ -181,8 +181,6 @@ page('about','About · Branch Vincent','Branch Vincent is a designer and softwar
       <div class="reveal">
         <dl class="facts">
           <div><dt>Based in</dt><dd>Yogyakarta, Indonesia</dd></div>
-          <div><dt>Grew up</dt><dd>In the U.S. until he was 8</dd></div>
-          <div><dt>Languages</dt><dd>English and Indonesian</dd></div>
         </dl>
         <ul class="chips" aria-label="Skills">
           <li>Interface design</li><li>Creative direction</li><li>UI / UX</li><li>Front end</li>

@@ -366,3 +366,7 @@ svg { flex: none; }
 }
 .texs .tex-word { font-size: clamp(84px, 7.2vw, 124px); }
 @media (max-width: 760px) { .texs .tex-word { font-size: 110px; } }
+.tex-mono .tex-media { background: #111; }
+.tex-mono .tex-media img { mix-blend-mode: normal; filter: grayscale(1) contrast(1.1) brightness(.85); }
+.tex-mono::before { display: none; }
+.tex-mono .tex-copy { width: calc(100% - 40px); max-width: 420px; }
