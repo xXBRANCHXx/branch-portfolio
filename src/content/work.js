@@ -38,8 +38,8 @@ export const projects = [
     ],
     tour: {
       desktop: true,
-      slides: ['Home', 'Product line', 'Catalog', 'Reviews wall'],
-      alt: ['The zerofoods.id home page: “Sweetness, minus sugar.” beside a ZERO Plain bottle', 'The product line section on black: syrup, drops and maple topping cards', 'The catalog page: “Choose Your ZERO.” with syrup, drops and maple topping', 'Customer reviews in two rows of cards'],
+      slides: ['Home', 'Daily habits', 'Flavors', 'Reviews wall'],
+      alt: ['The zerofoods.id home page: “Sweetness, minus sugar.” over a ZERO Plain bottle and an iced latte in a dark room', '“Built for Better Daily Habits.”: ZERO Syrup, Drops, Drops 4X and Maple Topping cards with prices', '“Nineteen flavors. Zero sugar in every one.” above a row of nineteen ZERO syrup bottles', '“What Customers Keep Saying.” beside columns of customer reviews'],
     },
     built: [
       { title: 'A home page that moves', text: 'A loading counter, a tagline marquee, a two-row reviews wall and a pinned section that pulls the product line apart as you scroll, with smooth scrolling throughout.' },
@@ -56,13 +56,8 @@ export const projects = [
       { value: 2, label: 'Languages' },
       { value: 3, label: 'Sitemaps that update themselves' },
     ],
-    gallery: [
-      { type: 'img', file: 'fruit', w: 1080, h: 1080, size: 'third', alt: 'ZERO Strawberry, Mango and Lychee syrup bottles with fresh fruit on concrete' },
-      { type: 'img', file: 'drops', w: 1080, h: 1080, size: 'third', alt: 'A ZERO Drops Plain bottle with its dropper raised, on black' },
-      { type: 'img', file: 'maple', w: 1080, h: 1080, size: 'third', alt: 'ZERO maple topping pouring off a spoon, captioned “Authentic Texture”' },
-    ],
-    galleryCaption: 'Product photography used across the site.',
-    stack: ['Vite', 'Vanilla JavaScript', 'Lenis', 'PHP', 'Duitku', 'Biteship', 'WhatsApp ordering', 'Playwright', 'JSON-LD'],
+    gallery: [],
+    stack: ['Vite', 'Lenis', 'PHP', 'Duitku', 'Biteship', 'WhatsApp ordering', 'Playwright', 'JSON-LD'],
   },
   {
     slug: 'ezkart',
@@ -72,7 +67,7 @@ export const projects = [
     year: '2026',
     role: 'Solo developer',
     scope: ['Commerce platform', 'Solo build'],
-    lede: 'A commerce platform for Indonesian sellers: one branded page and one link that goes straight to checkout. I designed and built it on my own.',
+    lede: 'A commerce platform for Indonesian sellers: one branded page and one link that goes straight to checkout. Designed and built by Branch alone, as its solo developer.',
     cover: { w: 819, h: 1024, alt: 'Two “form.” bottles, the demo brand used across Ezkart, in black and white' },
     brief: [
       'Small Indonesian businesses sell through Instagram bios, ads and WhatsApp chats, and usually stitch together separate tools for their page, payments, orders and shipping. Ezkart puts that into one flow: add a product, design its page without code, share one link.',
@@ -104,7 +99,7 @@ export const projects = [
       { type: 'img', file: 'one-link', w: 1440, h: 900, size: 'half', alt: 'A frame from the film: “One link. All yours.” next to a published “form.” product page' },
     ],
     galleryCaption: 'The 15-second product film and its demo brand, “form.”',
-    stack: ['HTML and CSS', 'Vanilla JavaScript', 'PHP 8', 'Midtrans', 'Biteship', 'Leaflet', 'Playwright', 'FFmpeg', 'axe'],
+    stack: ['HTML and CSS', 'PHP 8', 'Midtrans', 'Biteship', 'Leaflet', 'Playwright', 'FFmpeg', 'axe'],
   },
   {
     slug: 'easy-solutions',
@@ -149,7 +144,7 @@ export const projects = [
       ] },
     ],
     galleryCaption: 'The hero illustration and the three product brands the site introduces.',
-    stack: ['Node.js', 'Vanilla JavaScript', 'Hand-written CSS', 'Playwright', 'axe', 'GitHub Actions'],
+    stack: ['Node.js', 'Hand-written CSS', 'Playwright', 'axe', 'GitHub Actions'],
   },
   {
     slug: 'jenang-gemi',
@@ -190,8 +185,7 @@ export const projects = [
       { type: 'img', file: 'bowls', w: 1080, h: 1080, size: 'half', alt: 'Four bowls of Jenang Gemi porridge, one per flavor, on a wooden board' },
       { type: 'img', file: 'jamu', w: 1080, h: 1080, size: 'half', alt: 'A glass mug of orange turmeric Jamu Gemi with turmeric, arrowroot powder and palm sugar' },
     ],
-    galleryCaption: 'Product imagery used across the site.',
-    stack: ['Vite', 'Vanilla JavaScript', 'PHP', 'MySQL', 'WhatsApp Business API', 'JSON-LD'],
+    stack: ['Vite', 'PHP', 'MySQL', 'WhatsApp Business API', 'JSON-LD'],
   },
   {
     slug: 'royal-syrup',
@@ -217,12 +211,11 @@ export const projects = [
     ],
     quote: { text: 'Local prices, imported quality.', original: 'Harga lokal, kualitas impor.', source: 'Home page headline, royalsyrup.id' },
     gallery: [
-      { type: 'img', file: 'strawberry', w: 900, h: 1213, size: 'half', alt: 'A one-liter bottle of Royal Strawberry syrup with strawberries and a milk splash' },
-      { type: 'img', file: 'hazelnut', w: 900, h: 1135, size: 'half', alt: 'A one-liter bottle of Royal Hazelnut syrup with a chocolate splash and hazelnuts' },
-      { type: 'img', file: 'choco', w: 1100, h: 806, size: 'half', alt: 'The Choco Powder Series banner with two chocolate powder pouches' },
-      { type: 'img', file: 'matcha', w: 1100, h: 796, size: 'half', alt: 'The Matcha Powder Series banner with two matcha powder pouches' },
+      { type: 'img', file: 'site-catalog', w: 1440, h: 900, size: 'half', alt: 'The catalog page of royalsyrup.id: Koleksi Lengkap Royal, beside a Royal Premium Syrup shirt' },
+      { type: 'img', file: 'site-concentrate', w: 1440, h: 900, size: 'half', alt: 'The home page section on concentration: Konsistensi & Konsentrasi, beside a gloved hand pouring a bottle' },
+      { type: 'img', file: 'site-sugar-free', w: 1440, h: 900, size: 'half', alt: 'The Sugar-Free Series section: Manis Tanpa Kompromi, beside a bottle of sugar-free Cocopandan syrup' },
+      { type: 'img', file: 'site-about', w: 1440, h: 900, size: 'half', alt: 'The about page of royalsyrup.id: Tentang Kami, with the Royal crown logo' },
     ],
-    galleryCaption: 'Royal’s syrups and drink powders.',
     stack: ['Squarespace', 'Indonesian copywriting', 'WhatsApp contact links'],
   },
 ];

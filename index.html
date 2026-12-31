@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Branch Vincent · Web designer and developer in Yogyakarta, Indonesia</title>
-<meta name="description" content="Branch Vincent is a web designer and developer in Yogyakarta, Indonesia. Websites built for ZERO, Ezkart, Easy Solutions, Jenang Gemi and Royal Syrup.">
+<title>Branch Vincent · Designer and developer, co-founder of Radish Labs</title>
+<meta name="description" content="Branch Vincent is a designer and software developer in Yogyakarta, Indonesia, and co-founder of the software studio Radish Labs. Work for ZERO, Ezkart, Easy Solutions, Jenang Gemi and Royal Syrup.">
 <meta name="author" content="Branch Vincent">
 <meta name="theme-color" content="#0a0a0b">
 <meta name="color-scheme" content="dark">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Branch Vincent">
-<meta property="og:title" content="Branch Vincent · Websites, built with intent.">
-<meta property="og:description" content="Branch Vincent: web design and engineering from Yogyakarta, Indonesia. Selected work: zerofoods.id, ezkart.id, easysolutions.id, jenanggemi.com, royalsyrup.id.">
+<meta property="og:title" content="Branch Vincent · Co-founder of Radish Labs">
+<meta property="og:description" content="Branch Vincent: design and software engineering from Yogyakarta, Indonesia. Co-founder of Radish Labs. Selected work: zerofoods.id, ezkart.id, easysolutions.id, jenanggemi.com, royalsyrup.id.">
 <meta property="og:url" content="https://branchvincent.radishlabs.id/">
 <!-- Absolute so WhatsApp, LinkedIn and X can load the preview image. Keep in step with site.url in src/content/work.js (the build checks). -->
 <meta property="og:image" content="https://branchvincent.radishlabs.id/assets/og-image.jpg">
@@ -34,7 +34,7 @@
       "url": "https://branchvincent.radishlabs.id/",
       "name": "Branch Vincent",
       "alternateName": "Branch Vincent Portfolio",
-      "description": "Portfolio of Branch Vincent, web designer and developer in Yogyakarta, Indonesia.",
+      "description": "Portfolio of Branch Vincent, designer and developer in Yogyakarta, Indonesia, and co-founder of Radish Labs.",
       "inLanguage": "en",
       "publisher": { "@id": "https://branchvincent.radishlabs.id/#person" }
     },
@@ -42,7 +42,7 @@
       "@type": "ProfilePage",
       "@id": "https://branchvincent.radishlabs.id/",
       "url": "https://branchvincent.radishlabs.id/",
-      "name": "Branch Vincent · Web designer and developer in Yogyakarta, Indonesia",
+      "name": "Branch Vincent · Designer and developer, co-founder of Radish Labs",
       "isPartOf": { "@id": "https://branchvincent.radishlabs.id/#website" },
       "mainEntity": { "@id": "https://branchvincent.radishlabs.id/#person" }
     },
@@ -61,16 +61,21 @@
         "height": 1350,
         "caption": "Branch Vincent"
       },
-      "jobTitle": "Web designer and developer",
-      "description": "Branch Vincent is a web designer and developer in Yogyakarta, Indonesia, building websites, back ends and admin panels for brands.",
-      "affiliation": { "@type": "Organization", "name": "Zerofoods Indonesia", "alternateName": "ZERO", "url": "https://zerofoods.id" },
+      "jobTitle": "Co-founder and design lead, Radish Labs",
+      "description": "Branch Vincent is a designer and software developer in Yogyakarta, Indonesia, and co-founder of Radish Labs, a software studio that builds automations, dashboards and AI tools for businesses.",
+      "worksFor": { "@type": "Organization", "name": "Radish Labs", "url": "https://radishlabs.id/" },
+      "affiliation": [
+        { "@type": "Organization", "name": "Radish Labs", "url": "https://radishlabs.id/" },
+        { "@type": "Organization", "name": "Zerofoods Indonesia", "alternateName": "ZERO", "url": "https://zerofoods.id" }
+      ],
       "email": "mailto:vincentbranch23@gmail.com",
       "address": { "@type": "PostalAddress", "addressLocality": "Yogyakarta", "addressCountry": "ID" },
       "knowsLanguage": ["en", "id"],
-      "knowsAbout": ["Web design", "Web development", "Software engineering", "UI and UX design", "Back-end systems", "3D"],
+      "knowsAbout": ["Web design", "Web development", "Software engineering", "UI and UX design", "Back-end systems", "Automation", "3D"],
       "sameAs": [
         "https://www.linkedin.com/in/branch-vincent/",
-        "https://www.instagram.com/vincentbranch23/"
+        "https://www.instagram.com/vincentbranch23/",
+        "https://radishlabs.id/studio"
       ]
     }
   ]
@@ -79,345 +84,264 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<!-- fonts:start (self-hosted Lexend and Six Caps, latin subset) -->
+<!-- fonts:start (self-hosted Lexend, Six Caps and Mrs Saint Delafield, latin subset) -->
 <link rel="preload" as="font" href="assets/fonts/sixcaps-latin.woff2" type="font/woff2" crossorigin>
 <link rel="preload" as="font" href="assets/fonts/lexend-latin.woff2" type="font/woff2" crossorigin>
 <style>
   @font-face { font-family: 'Lexend'; font-style: normal; font-weight: 300 600; font-display: swap; src: url(assets/fonts/lexend-latin.woff2) format('woff2'); }
   @font-face { font-family: 'Six Caps'; font-style: normal; font-weight: 400; font-display: block; src: url(assets/fonts/sixcaps-latin.woff2) format('woff2'); }
+  @font-face { font-family: 'Mona Sans'; font-style: normal; font-weight: 400 800; font-display: swap; src: url(assets/fonts/mona-sans-latin.woff2) format('woff2'); }
+  @font-face { font-family: 'Mrs Saint Delafield'; font-style: normal; font-weight: 400; font-display: swap; src: url(assets/fonts/delafield-latin.woff2) format('woff2'); }
 </style>
 <!-- fonts:end -->
-<link rel="preload" as="image" href="assets/portrait.webp" type="image/webp" fetchpriority="high">
-<!-- Case studies load ahead of the click, so the cover morph plays on the first visit too (Chrome and Edge).
-     Prefetch only: prerendering is left out because it can't be tested here, and with the image warm-up in
-     transitions.js the morph already plays on the first click. -->
+<link rel="preload" as="image" href="assets/portrait-cut.webp" type="image/webp" fetchpriority="high">
 <script type="speculationrules">
   {"prefetch": [{"where": {"selector_matches": "a[data-vt-link]"}, "eagerness": "eager"}]}
 </script>
 <script>
-  // Set the animation classes before first paint so the page never flashes unstyled.
-  // If the main script has not started within 4s, drop them and show the static page.
+  // Animation classes go on before first paint so the page never flashes unstyled.
+  // If the main script hasn't started within 4s, show the static page instead.
   (function () {
     var d = document.documentElement;
     d.classList.add('has-js');
-
-    // The page this tab was on before, if it was one of ours (transitions.js notes it on the way out).
-    function fromPath() {
-      var url = '';
-      try { url = sessionStorage.getItem('vt-from') || ''; } catch (e) {}
-      var act = window.navigation && navigation.activation;
-      if (act && act.from && act.from.url) url = act.from.url;
-      try { return url ? new URL(url, location.href).pathname : ''; } catch (e) { return ''; }
-    }
-    var fromCase = /\/work\/[^/]+\/?$/.test(fromPath());
-    // Someone coming back from a case study has seen enough of the site to skip the opening sequence.
-    if (fromCase) { try { sessionStorage.setItem('bv-intro-seen', '1'); } catch (e) {} }
-
-    // Page-to-page zoom (Chrome, Edge, Safari 18+). Arriving here always zooms out. Coming back from a
-    // case study, its cover shrinks back into the image on its row, and the row is shown at once (no
-    // reveal animation). Back and Forward keep the scroll position the browser restores; "All work" and
-    // the Work link (#work) bring the row into view. If the row isn't on screen, the cover zooms out alone.
+    // Page-to-page zoom (Chrome, Edge, Safari 18+): arriving here always zooms out. Coming back from
+    // a case study, its cover shrinks back into that project's card if the card is on screen.
     addEventListener('pagereveal', function (e) {
-      var from = fromPath();
-      try { sessionStorage.removeItem('vt-from'); } catch (err) {}
+      var from = '';
+      try { from = sessionStorage.getItem('vt-from') || ''; sessionStorage.removeItem('vt-from'); } catch (err) {}
+      var act = window.navigation && navigation.activation;
+      if (act && act.from && act.from.url) from = act.from.url;
+      try { from = from ? new URL(from, location.href).pathname : ''; } catch (err) { from = ''; }
       var vt = e.viewTransition;
       if (!vt) return;
+      d.classList.add('is-loaded');
       d.setAttribute('data-vt', 'out');
-      document.querySelectorAll('[data-vt-media]').forEach(function (m) { m.style.viewTransitionName = ''; });
-      var act = window.navigation && navigation.activation;
-      var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
-      var traverse = act ? act.navigationType === 'traverse' : !!(nav && nav.type === 'back_forward');
-      // A link to a section (#work, #about) would only scroll there after this first frame, so scroll now.
-      var target = !traverse && location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+      var target = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
       if (target) target.scrollIntoView({ behavior: 'instant' });
-      var row = null;
-      document.querySelectorAll('a[data-vt-link]').forEach(function (a) { if (from && a.pathname === from) row = a; });
-      var media = row && row.querySelector('[data-vt-media]');
+      var media = null;
+      document.querySelectorAll('a[data-vt-link]').forEach(function (a) {
+        if (from && a.pathname === from) media = a.querySelector('[data-vt-media]');
+      });
       if (media) {
         var r = media.getBoundingClientRect();
-        var onScreen = function () { return r.bottom > 0 && r.top < innerHeight; };
-        if (!onScreen() && !traverse && location.hash === '#work') {
-          // Drop #work from the address first, or the browser's own jump to it can pull the page away mid-zoom.
-          history.replaceState(history.state, '', location.pathname + location.search);
-          row.scrollIntoView({ block: 'center', behavior: 'instant' });
-          r = media.getBoundingClientRect();
-        }
-        if (onScreen()) {
+        if (r.bottom > 0 && r.top < innerHeight) {
           media.style.viewTransitionName = 'case-cover';
-          row.classList.add('is-in', 'vt-now');
-          media.classList.add('is-in');
-        } else {
-          media = null;
-        }
+          media.closest('.reveal') && media.closest('.reveal').classList.add('is-in');
+        } else media = null;
       }
-      var done = function () {
-        d.removeAttribute('data-vt');
-        if (media) { media.style.viewTransitionName = ''; row.classList.remove('vt-now'); }
-      };
+      var done = function () { d.removeAttribute('data-vt'); if (media) media.style.viewTransitionName = ''; };
       vt.finished.then(done, done);
     });
     setTimeout(function () {
-      // Too late for the animations: show the static page and keep it static even if the script arrives later.
-      // Dropping has-js too puts the nav back in the page, so the MENU button is never left without a script behind it.
-      if (!d.classList.contains('js-live')) { d.classList.remove('has-js', 'motion', 'is-intro'); d.classList.add('no-motion'); }
+      if (!d.classList.contains('js-live')) { d.classList.remove('has-js', 'motion'); d.classList.add('no-motion'); }
     }, 4000);
     try {
       if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window) || !('animate' in Element.prototype)) return;
       d.classList.add('motion');
-      var seen = null;
-      try { seen = sessionStorage.getItem('bv-intro-seen'); } catch (e) {}
-      if (!seen && location.hash.length < 2) d.classList.add('is-intro');
     } catch (e) {}
   })();
 </script>
-<!-- Opt in to page-to-page transitions here, not only in the stylesheet: Chrome decides when it reaches
-     <body>, and a stylesheet still loading at that moment made it skip the transition now and then. -->
+<style>
+  /* Quick loader: painted with the first frame, lifted once the hero's font and portrait are ready. */
+  .loader { display: none; }
+  .has-js .loader { display: grid; position: fixed; inset: 0; z-index: 1000; place-items: center; background: #0a0a0b; transition: opacity .35s ease, visibility 0s linear .35s; }
+  .loader-in { width: min(220px, 50vw); display: grid; gap: 14px; justify-items: center; }
+  .loader-name { font: 400 44px/1 'Six Caps', 'Arial Narrow', sans-serif; letter-spacing: .04em; color: #f4f1ec; }
+  .loader-bar { width: 100%; height: 2px; background: rgba(255, 255, 255, .12); overflow: hidden; }
+  .loader-bar i { display: block; height: 100%; background: #e0141c; transform-origin: 0 50%; animation: loaderBar 1.2s cubic-bezier(.2, .7, .2, 1) both; }
+  .is-loaded .loader-bar i { animation-duration: .25s; }
+  @keyframes loaderBar { from { transform: scaleX(0); } to { transform: scaleX(.92); } }
+  .is-loaded .loader-bar i { transform: scaleX(1); animation: none; transition: transform .2s ease; }
+  .is-loaded .loader, .no-motion .loader, html[data-vt] .loader { opacity: 0; visibility: hidden; }
+  .no-motion .loader, html[data-vt] .loader { display: none; }
+</style>
+<!-- Opt in to page-to-page transitions here, not only in the stylesheet: Chrome decides when it reaches <body>. -->
 <style>@view-transition { navigation: auto; }</style>
-<!-- Arriving with a zoom, the first frame must already show the right place on the page (see the pagereveal handler above). -->
-<link rel="expect" href="#site-footer" blocking="render">
-<link rel="stylesheet" href="./src/style.css">
+<link rel="stylesheet" href="./src/home.css">
 </head>
 <body>
+<div class="loader" aria-hidden="true"><div class="loader-in"><span class="loader-name">Branch Vincent</span><span class="loader-bar"><i></i></span></div></div>
 <a class="skip" href="#main">Skip to content</a>
 <div class="progress" aria-hidden="true"></div>
 
-<header class="site-header" id="site-header">
-  <a class="wordmark" href="#top" aria-label="Branch Vincent, back to top">BRANCH VINCENT</a>
-  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">MENU</button>
-  <nav class="site-nav" id="site-nav" aria-label="Main">
-    <ul class="nav-links">
-      <li><a href="#work" style="--i: 0">Work</a></li>
-      <li><a href="#approach" style="--i: 1">Approach</a></li>
-      <li><a href="#about" style="--i: 2">About</a></li>
-      <li><a class="pill" href="#contact" style="--i: 3">Let<span class="apos">’</span>s talk</a></li>
-    </ul>
+<header class="hd" id="site-header">
+  <a class="hd-brand" href="#top" aria-label="Branch Vincent, back to top">Branch Vincent</a>
+  <nav class="hd-nav" aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="about/">About</a>
+    <a href="process/">Process</a>
+    <a href="#contact">Contact</a>
   </nav>
+  <a class="hd-cta" href="https://radishlabs.id/" target="_blank" rel="noopener">Radish Labs ↗<span class="visually-hidden"> (opens in a new tab)</span></a>
 </header>
 
 <main id="main">
+  <!-- HERO -->
   <section class="hero" id="top" aria-labelledby="hero-title">
-    <div class="hero-photo">
-      <div class="parallax" data-parallax="0.12">
-        <picture>
-          <source srcset="assets/portrait.webp" type="image/webp">
-          <img src="assets/portrait.jpg" alt="Black and white portrait of Branch Vincent" width="1080" height="1350" fetchpriority="high">
-        </picture>
-        <div class="blue-square" aria-hidden="true"></div>
-      </div>
+    <p class="hero-word" aria-hidden="true">
+      <span style="--i:0">P</span><span style="--i:1">O</span><span style="--i:2">R</span><span style="--i:3">T</span><span style="--i:4">F</span><span style="--i:5">O</span><span style="--i:6">L</span><span style="--i:7">I</span><span style="--i:8">O</span>
+    </p>
+    <div class="hero-photo" data-parallax>
+      <img srcset="assets/portrait-cut-640.webp 640w, assets/portrait-cut.webp 1280w" sizes="(max-width: 760px) 92vw, 46vw" src="assets/portrait-cut.webp" alt="Black and white portrait of Branch Vincent in a white shirt" width="1280" height="1600" fetchpriority="high">
     </div>
-    <div class="hero-content">
-      <h1 class="hero-name display" id="hero-title" aria-label="Branch Vincent, web designer and developer">
-        <span class="split-line" aria-hidden="true"><span>BRANCH</span></span>
-        <span class="split-line" aria-hidden="true"><span style="--i: 2">VINCENT</span></span>
+
+    <div class="hero-left">
+      <p class="hello" aria-hidden="true">Hello, I’m</p>
+      <h1 class="hero-name" id="hero-title" aria-label="Branch Vincent, co-founder of Radish Labs">
+        <span class="line" aria-hidden="true"><span>BRANCH</span></span>
+        <span class="line" aria-hidden="true"><span>VINCENT</span></span>
       </h1>
-      <div class="hero-sub">
-        <p class="tagline">Websites, built with intent.</p>
-        <p class="intro">Design, development, and structure working together, so your site looks right and performs quietly in the background.</p>
-      </div>
-      <ul class="tags" aria-label="Disciplines">
-        <li style="--i: 0" data-scramble>MARKETING</li>
-        <li style="--i: 1" data-scramble>DESIGN</li>
-        <li style="--i: 2" class="accent" data-scramble>ENGINEERING</li>
-      </ul>
+      <p class="hero-bio">Design lead at <a href="https://radishlabs.id/" target="_blank" rel="noopener">Radish Labs<span class="visually-hidden"> (opens in a new tab)</span></a>, the software studio co-owned with Brenton Vincent. Automations, dashboards and AI tools that businesses run on, designed to look and feel right for the people who use them every day.</p>
+      <p class="hero-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg> Yogyakarta, Indonesia</p>
     </div>
-    <a class="scroll-cue" href="#values" aria-label="Scroll to the next section">SCROLL</a>
+
+    <div class="hero-right">
+      <dl class="stats">
+        <div><dt>Brands built for</dt><dd data-count="5">5</dd></div>
+        <div><dt>Products for Easy Solutions</dt><dd data-count="3">3</dd></div>
+        <div><dt>Shops on one ZERO catalog</dt><dd data-count="4">4</dd></div>
+      </dl>
+    </div>
   </section>
 
-  <section class="values" id="values" aria-labelledby="values-title">
-    <div class="values-wave" aria-hidden="true">
-      <noscript><img src="assets/wave.png" alt="" width="1262" height="797" decoding="async"></noscript>
+  <!-- WORK -->
+  <!-- WHAT HE DOES -->
+  <section class="block" id="does" aria-labelledby="does-title">
+    <div class="block-head">
+      <h2 id="does-title">What he does</h2>
+      <span class="rule" aria-hidden="true"></span>
     </div>
-    <h2 class="label" id="values-title" data-scramble>Your brand deserves</h2>
-    <ul class="values-words display">
-      <li>TASTE</li>
-      <li class="outline">STRATEGY</li>
-      <li>SPEED</li>
-      <li class="accent">FLEXIBILITY</li>
-    </ul>
-  </section>
-
-  <section class="container section" id="work" aria-labelledby="work-title">
-    <div class="work-head">
-      <h2 class="display" id="work-title" data-split="chars">SELECTED WORK</h2>
-      <p class="reveal">Websites, products, and brand work for Indonesian businesses.</p>
-    </div>
-    <ol class="work-list">
-      <li>
-        <a class="project project-current reveal" href="work/zero/" aria-labelledby="p1-name p1-cs" aria-describedby="p1-desc" data-cursor="VIEW" data-vt-link>
-          <span class="project-num" aria-hidden="true">01</span>
-          <div class="project-body">
-            <div class="project-title">
-              <h3 id="p1-name">zerofoods.id <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></h3>
-              <span class="badge">MOST RECENT</span>
-            </div>
-            <p class="project-desc" id="p1-desc">Brand direction, product visuals, and the website for ZERO, a zero-calorie syrup brand recently rebuilt with a sharper, more premium identity.</p>
-            <p class="project-scope" data-scramble>BRAND · PRODUCT VISUALS · WEBSITE</p>
-          </div>
-          <div class="project-media wipe" data-vt-media>
-            <img src="assets/work/zero/cover.webp" srcset="assets/work/zero/cover-480.webp 480w, assets/work/zero/cover.webp 864w" sizes="(max-width: 600px) min(420px, 92vw), 300px" alt="ZERO syrup bottles in Hazelnut, Salted Caramel and Plain on a concrete bar top, in black and white" width="864" height="1080" loading="lazy" decoding="async">
-            <div class="tint on-hover" aria-hidden="true"></div>
-          </div>
-          <span class="visually-hidden" id="p1-cs">case study</span>
+    <p class="block-lead reveal">Branch works across the whole job: how a product looks, the code that makes it run, and the studio that keeps it running after launch. Most clients get all three from one person, which is why the work ships quickly and holds together.</p>
+    <ol class="texs">
+      <li class="reveal" style="--d:0ms">
+        <a class="tex" href="process/">
+          <span class="tex-media"><img src="assets/laptop.webp" alt="Hands typing code on a laptop" width="712" height="872" loading="lazy" decoding="async" style="object-position:40% 40%"></span>
+          <span class="tex-label">01 / BUILD</span>
+          <span class="tex-block" aria-hidden="true"><span class="tex-num">01</span></span>
+          <span class="tex-copy"><span class="tex-title">Build</span><span class="tex-text">Front end, back end, admin dashboards and the automations that connect them.</span><span class="tex-link">How a project runs <svg viewBox="0 0 40 12" aria-hidden="true"><path d="M0 6h38M33 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></span>
         </a>
       </li>
-      <li>
-        <a class="project reveal" href="work/ezkart/" aria-labelledby="p2-name p2-cs" aria-describedby="p2-desc" data-cursor="VIEW" data-vt-link>
-          <span class="project-num" aria-hidden="true">02</span>
-          <div class="project-body">
-            <div class="project-title">
-              <h3 id="p2-name">ezkart.id <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></h3>
-            </div>
-            <p class="project-desc" id="p2-desc">Ezkart, a commerce platform I built as its solo developer. Sellers add their products, design a branded page without code, and share one link that takes customers straight to checkout.</p>
-            <p class="project-scope" data-scramble>COMMERCE PLATFORM · SOLO BUILD</p>
-          </div>
-          <div class="project-media dim wipe" data-vt-media>
-            <img src="assets/work/ezkart/cover.webp" srcset="assets/work/ezkart/cover-480.webp 480w, assets/work/ezkart/cover.webp 819w" sizes="(max-width: 600px) min(420px, 92vw), 300px" alt="Two “form.” bottles, the demo brand used across Ezkart, in black and white" width="819" height="1024" loading="lazy" decoding="async">
-            <div class="tint on-hover" aria-hidden="true"></div>
-          </div>
-          <span class="visually-hidden" id="p2-cs">case study</span>
+      <li class="reveal" style="--d:90ms">
+        <a class="tex tex-bw" href="work/">
+          <span class="tex-media"><img src="assets/origami-paper.webp" alt="A portrait of Branch drawn half as a photo and half as a line sketch" width="1162" height="1135" loading="lazy" decoding="async" style="object-position:100% 40%"></span>
+          <span class="tex-label">02 / DESIGN</span>
+          <span class="tex-block" aria-hidden="true"><span class="tex-num">02</span></span>
+          <span class="tex-copy"><span class="tex-title">Design</span><span class="tex-text">Interfaces, brands and the small details that decide how a product feels to use.</span><span class="tex-link">See the work <svg viewBox="0 0 40 12" aria-hidden="true"><path d="M0 6h38M33 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></span>
         </a>
       </li>
-      <li>
-        <a class="project reveal" href="work/easy-solutions/" aria-labelledby="p3-name p3-cs" aria-describedby="p3-desc" data-cursor="VIEW" data-vt-link>
-          <span class="project-num" aria-hidden="true">03</span>
-          <div class="project-body">
-            <div class="project-title">
-              <h3 id="p3-name">easysolutions.id <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></h3>
-            </div>
-            <p class="project-desc" id="p3-desc">The company site for Easy Solutions Indonesia, the technology company behind Ezkart, Ezpay, and an ERP with AI agents.</p>
-            <p class="project-scope" data-scramble>WEBSITE</p>
-          </div>
-          <div class="project-media dim wipe" data-vt-media>
-            <img src="assets/work/easy-solutions/cover.webp" srcset="assets/work/easy-solutions/cover-480.webp 480w, assets/work/easy-solutions/cover.webp 819w" sizes="(max-width: 600px) min(420px, 92vw), 300px" alt="A city skyline at dusk with a tall glass tower, in black and white" width="819" height="1024" loading="lazy" decoding="async">
-            <div class="tint on-hover" aria-hidden="true"></div>
-          </div>
-          <span class="visually-hidden" id="p3-cs">case study</span>
-        </a>
-      </li>
-      <li>
-        <a class="project reveal" href="work/jenang-gemi/" aria-labelledby="p4-name p4-cs" aria-describedby="p4-desc" data-cursor="VIEW" data-vt-link>
-          <span class="project-num" aria-hidden="true">04</span>
-          <div class="project-body">
-            <div class="project-title">
-              <h3 id="p4-name">jenanggemi.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></h3>
-            </div>
-            <p class="project-desc" id="p4-desc">A modern website for Jenang Gemi, an Indonesian functional-food brand building a stronger online presence.</p>
-            <p class="project-scope" data-scramble>WEBSITE</p>
-          </div>
-          <div class="project-media dim wipe" data-vt-media>
-            <img src="assets/work/jenang-gemi/cover.webp" srcset="assets/work/jenang-gemi/cover-480.webp 480w, assets/work/jenang-gemi/cover.webp 864w" sizes="(max-width: 600px) min(420px, 92vw), 300px" alt="An open Jenang Gemi Bubur box with its sachets on a wooden board, in black and white" width="864" height="1080" loading="lazy" decoding="async">
-            <div class="tint on-hover" aria-hidden="true"></div>
-          </div>
-          <span class="visually-hidden" id="p4-cs">case study</span>
-        </a>
-      </li>
-      <li>
-        <a class="project reveal" href="work/royal-syrup/" aria-labelledby="p5-name p5-cs" aria-describedby="p5-desc" data-cursor="VIEW" data-vt-link>
-          <span class="project-num" aria-hidden="true">05</span>
-          <div class="project-body">
-            <div class="project-title">
-              <h3 id="p5-name">royalsyrup.id <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></h3>
-            </div>
-            <p class="project-desc" id="p5-desc">Website and positioning for Royal Syrup, focused on local coffee shops, product clarity, and a stronger market presence.</p>
-            <p class="project-scope" data-scramble>POSITIONING · WEBSITE</p>
-          </div>
-          <div class="project-media dim wipe" data-vt-media>
-            <img src="assets/work/royal-syrup/cover.webp" srcset="assets/work/royal-syrup/cover-480.webp 480w, assets/work/royal-syrup/cover.webp 960w" sizes="(max-width: 600px) min(420px, 92vw), 300px" alt="A bartender in black gloves holding a bottle of Royal Mint syrup and a jigger, in black and white" width="960" height="1200" loading="lazy" decoding="async">
-            <div class="tint on-hover" aria-hidden="true"></div>
-          </div>
-          <span class="visually-hidden" id="p5-cs">case study</span>
+      <li class="reveal" style="--d:180ms">
+        <a class="tex" href="about/">
+          <span class="tex-media"><img src="assets/studio-whiteboard.webp" alt="Two people mapping out a flow chart on a whiteboard" width="1512" height="1182" loading="lazy" decoding="async" style="object-position:62% 50%"></span>
+          <span class="tex-label">03 / STUDIO</span>
+          <span class="tex-block" aria-hidden="true"><span class="tex-num">03</span></span>
+          <span class="tex-copy"><span class="tex-title">Radish Labs</span><span class="tex-text">The software studio he co-owns, building tools that businesses run on every day.</span><span class="tex-link">His story <svg viewBox="0 0 40 12" aria-hidden="true"><path d="M0 6h38M33 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></span>
         </a>
       </li>
     </ol>
   </section>
 
-  <section class="approach" id="approach" aria-labelledby="approach-title">
-    <div class="paper" data-clip>
-      <div class="paper-media reveal">
-        <picture>
-          <source srcset="assets/origami-paper.webp" type="image/webp">
-          <img src="assets/origami-paper.jpg" alt="Portrait of Branch Vincent drawn half as folded-paper origami and half as a line sketch" width="1162" height="1135" loading="lazy" decoding="async">
-        </picture>
-      </div>
-      <div class="paper-body">
-        <h2 class="display" id="approach-title" data-split="chars">MY APPROACH</h2>
-        <ol class="steps">
-          <li class="reveal" style="--d: 0ms"><span class="step-num" aria-hidden="true">1</span><div><h3>Strategy first.</h3><p>Define the message, audience, goal, and direction before touching the design.</p></div></li>
-          <li class="reveal" style="--d: 120ms"><span class="step-num" aria-hidden="true">2</span><div><h3>AI-accelerated.</h3><p>Use AI to generate, test, compare, write, build, and refine faster than traditional workflows.</p></div></li>
-          <li class="reveal" style="--d: 240ms"><span class="step-num" aria-hidden="true">3</span><div><h3>Design-directed.</h3><p>Control the visual identity with taste, hierarchy, spacing, typography, and brand feeling.</p></div></li>
-        </ol>
-      </div>
+  <section class="block" id="work" aria-labelledby="work-title">
+    <div class="block-head">
+      <h2 id="work-title">Selected projects</h2>
+      <span class="rule" aria-hidden="true"></span>
+      <a class="head-link" href="work/">All work, in detail <svg viewBox="0 0 40 12" aria-hidden="true"><path d="M0 6h38M33 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
     </div>
+    <ol class="cards">
+      <li class="reveal" style="--d:0ms">
+        <a class="card" href="work/zero/" data-vt-link aria-describedby="c1-d">
+          <span class="card-media" data-vt-media><img src="assets/work/zero/screen-d1.webp" alt="ZERO’s home page: Sweetness, minus sugar. over a ZERO Plain bottle and an iced latte" width="1440" height="900" loading="lazy" decoding="async"><i class="tint" aria-hidden="true"></i></span>
+          <span class="card-foot"><span class="card-num">01</span><span class="card-txt"><span class="card-name">ZERO</span><span class="card-kind" id="c1-d">Brand, websites &amp; software</span></span><span class="arrow" aria-hidden="true"></span></span>
+        </a>
+      </li>
+      <li class="reveal" style="--d:90ms">
+        <a class="card" href="work/ezkart/" data-vt-link aria-describedby="c2-d">
+          <span class="card-media" data-vt-media><img src="assets/work/ezkart/screen-d1.webp" alt="Ezkart’s home page: Your products. Your own place to sell." width="1440" height="900" loading="lazy" decoding="async"><i class="tint" aria-hidden="true"></i></span>
+          <span class="card-foot"><span class="card-num">02</span><span class="card-txt"><span class="card-name">Ezkart</span><span class="card-kind" id="c2-d">Commerce platform · solo build</span></span><span class="arrow" aria-hidden="true"></span></span>
+        </a>
+      </li>
+      <li class="reveal" style="--d:0ms">
+        <a class="card" href="work/royal-syrup/" data-vt-link aria-describedby="c3-d">
+          <span class="card-media" data-vt-media><img src="assets/work/royal-syrup/screen-d1.webp" alt="Royal Syrup’s home page: Harga lokal, kualitas impor, beside a gloved hand holding a bottle of Royal Mint" width="1440" height="900" loading="lazy" decoding="async"><i class="tint" aria-hidden="true"></i></span>
+          <span class="card-foot"><span class="card-num">03</span><span class="card-txt"><span class="card-name">Royal Syrup</span><span class="card-kind" id="c3-d">Website &amp; positioning</span></span><span class="arrow" aria-hidden="true"></span></span>
+        </a>
+      </li>
+      <li class="reveal" style="--d:90ms">
+        <a class="card card-studio" href="https://radishlabs.id/" target="_blank" rel="noopener">
+          <span class="card-media studio-media">
+            <span class="studio-mark">Radish<br>Labs</span>
+            <span class="studio-line">We build software around your business.</span>
+          </span>
+          <span class="card-foot"><span class="card-num">04</span><span class="card-txt"><span class="card-name">Radish Labs</span><span class="card-kind">The studio · radishlabs.id</span></span><span class="arrow" aria-hidden="true"></span></span>
+          <span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+      </li>
+    </ol>
   </section>
 
-  <section class="container about" id="about" aria-labelledby="about-title">
-    <div class="about-media wipe">
-      <picture>
-        <source srcset="assets/laptop.webp" type="image/webp">
-        <img src="assets/laptop.jpg" alt="Branch Vincent typing code on a laptop" width="712" height="872" loading="lazy" decoding="async">
-      </picture>
+  <!-- EXPERIENCE -->
+  <section class="block exp" id="experience" aria-labelledby="exp-title">
+    <div class="block-head">
+      <h2 id="exp-title">Experience</h2>
+      <span class="rule" aria-hidden="true"></span>
+      <a class="head-link" href="about/">His story <svg viewBox="0 0 40 12" aria-hidden="true"><path d="M0 6h38M33 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
     </div>
-    <div class="about-body">
-      <h2 class="display" id="about-title" data-split="chars">ABOUT ME</h2>
-      <p class="about-lead reveal">I’m Branch Vincent, a developer in Yogyakarta. I learned to build software the practical way: as the only person in marketing, every landing page I wanted to advertise was one I had to build myself.</p>
-
-      <div class="about-block reveal">
-        <h3 class="label" data-scramble>How I got here</h3>
-        <ol class="path">
-          <li><span class="path-num" aria-hidden="true">01</span><div><h4>Graphics guy at ZERO</h4><p>ZERO was a very small company then. It took me a while to trust my own taste and make things look good.</p></div></li>
-          <li><span class="path-num" aria-hidden="true">02</span><div><h4>Rebrand, then CMO</h4><p>I rebranded ZERO. It’s now the largest zero-calorie syrup brand in Indonesia.</p></div></li>
-          <li><span class="path-num" aria-hidden="true">03</span><div><h4>A marketing team of one</h4><p>Ads needed landing pages, so I built them. Then I rebuilt our websites, and then an admin panel to track how they were doing and launch new campaigns.</p></div></li>
-          <li><span class="path-num" aria-hidden="true">04</span><div><h4>Every tool, rebuilt</h4><p>One thing led to another, until I’d rebuilt nearly every piece of software the company ran on.</p></div></li>
-          <li><span class="path-num" aria-hidden="true">05</span><div><h4>Solo developer at Ezkart</h4><p>Hired to build a commerce platform on my own.</p></div></li>
-          <li><span class="path-num" aria-hidden="true">06</span><div><h4>Now</h4><p>A business partner at ZERO in a consulting role, with most of my time spent writing software. I’ve built websites for four companies so far.</p></div></li>
-        </ol>
-      </div>
-
-      <div class="about-block reveal">
-        <h3 class="label" data-scramble>How I work</h3>
-        <p class="about-text">I use AI, but the vision is 100% mine. Every site starts with a clear idea of where it’s going, and I get there in about half the time of a traditional build. Websites are where I started, not where I stop: back ends, admin panels, integrations, and the 3D work I still use today.</p>
-        <p class="about-text about-next">I’m ready to start my career as a software engineer, building things I’m proud of.</p>
-      </div>
-
-      <dl class="facts reveal">
-        <div><dt>Based in</dt><dd>Yogyakarta, Indonesia</dd></div>
-        <div><dt>Grew up</dt><dd>In the U.S. until I was 8</dd></div>
-        <div><dt>Languages</dt><dd>English and Indonesian</dd></div>
-      </dl>
-
-      <div class="reveal">
-        <h3 class="label" style="margin-bottom: 14px;" data-scramble>All-in-one web development</h3>
-        <ul class="skills">
-          <li>AI-assisted development</li>
-          <li>Back-end systems</li>
-          <li>API calls and webhooks</li>
-          <li>UI and UX design</li>
-          <li>DNS and site management</li>
-          <li>3D</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="strip" aria-labelledby="strip-title">
-    <h2 class="label" id="strip-title" data-scramble>Off screen</h2>
-    <div class="film-viewport">
-      <ul class="film">
-        <li style="--r: 2.261"><picture><source srcset="assets/cactus.webp" type="image/webp"><img src="assets/cactus.jpg" alt="Film photo of a cactus and a lit cigarette" width="502" height="222" loading="lazy" decoding="async"></picture></li>
-        <li style="--r: 0.667"><picture><source srcset="assets/cowboy.webp" type="image/webp"><img src="assets/cowboy.jpg" alt="Branch Vincent in a cowboy hat by a waterfall" width="520" height="780" loading="lazy" decoding="async"></picture></li>
-        <li style="--r: 0.934"><picture><source srcset="assets/road.webp" type="image/webp"><img src="assets/road.jpg" alt="A mountain road seen through a car windshield" width="226" height="242" loading="lazy" decoding="async"></picture></li>
-        <li style="--r: 3.505"><picture><source srcset="assets/moto.webp" type="image/webp"><img src="assets/moto.jpg" alt="Film photo of a classic motorcycle" width="743" height="212" loading="lazy" decoding="async"></picture></li>
+    <div class="exp-grid">
+      <ul class="xp">
+        <li class="reveal"><strong>Co-founder &amp; design lead</strong><span>Radish Labs</span></li>
+        <li class="reveal" style="--d:80ms"><strong>Business partner, software</strong><span>ZERO · formerly CMO, led the rebrand</span></li>
+        <li class="reveal" style="--d:160ms"><strong>Solo developer</strong><span>Ezkart</span></li>
+        <li class="reveal" style="--d:240ms"><strong>Graphics, then a marketing team of one</strong><span>ZERO · where it all started</span></li>
       </ul>
+      <div class="skills reveal">
+        <p class="skills-hint">Pick a skill to see where it came from.</p>
+        <ul class="chips" aria-label="Skills">
+          <li><button type="button" class="chip" aria-pressed="false" data-story="Every screen of ZERO’s websites and admin panel, Ezkart’s storefront and builder, and now the client work at Radish Labs.">Interface design</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" data-story="As ZERO’s CMO he set the direction for its rebrand: the look, the campaigns and the website that carried it.">Creative direction</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" data-story="Learned by watching ZERO’s team and customers use what he built, then fixing whatever slowed them down. It is now the first step of every Radish Labs project.">UI / UX</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" data-story="It started with landing pages for ZERO’s own ads, because as the only marketer nobody else could build them. Then came full sites for ZERO, Easy Solutions, Jenang Gemi and Royal Syrup.">Front end</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" data-story="ZERO kept needing more than pages, so he built the systems behind them, like the single catalog feed its shops run on. Ezkart followed, with Branch as its solo developer.">Back-end systems</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" data-story="The first was an admin panel for ZERO’s campaigns. Since then, dashboards have become a core part of what Radish Labs builds for teams.">Admin dashboards</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" data-story="Connecting ZERO’s shops to one catalog and wiring Ezkart to the services a store depends on meant learning how systems talk to each other.">APIs &amp; webhooks</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" data-story="Replacing copy-and-paste work at ZERO with software that does it automatically. That idea became Radish Labs’ main offer.">Automation</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" data-story="AI tools let him ship in about half the usual time. The vision and the decisions stay his.">AI-assisted dev</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" data-story="Launching every site himself meant handling domains, DNS and deploys too, including this portfolio on radishlabs.id.">DNS &amp; hosting</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" data-story="He started as the graphics guy at ZERO and went on to lead its rebrand, then brought the same eye to the brands he builds sites for.">Branding</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" data-story="Learned alongside graphic design, and still part of his toolkit for visuals.">3D</button></li>
+        </ul>
+        <div class="skill-story" aria-live="polite" hidden><h3 class="skill-name"></h3><p class="skill-text"></p></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- PROCESS -->
+  <section class="block" id="process" aria-labelledby="process-title">
+    <div class="block-head">
+      <h2 id="process-title">Process</h2>
+      <span class="rule" aria-hidden="true"></span>
+      <a class="head-link" href="process/">Each step, in detail <svg viewBox="0 0 40 12" aria-hidden="true"><path d="M0 6h38M33 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+    </div>
+    <ol class="steps">
+      <li class="reveal"><span class="st-num">01</span><h3>Discover</h3><p>Sit with the team and see how the business really runs, day to day.</p></li>
+      <li class="reveal" style="--d:80ms"><span class="st-num">02</span><h3>Map</h3><p>Write down how the work gets done now and agree what to fix first.</p></li>
+      <li class="reveal" style="--d:160ms"><span class="st-num">03</span><h3>Design</h3><p>Sketch every screen and how it feels, in the order people work.</p></li>
+      <li class="reveal" style="--d:240ms"><span class="st-num">04</span><h3>Build</h3><p>Ship a part at a time, so it can be tried as soon as it works.</p></li>
+      <li class="reveal" style="--d:320ms"><span class="st-num">05</span><h3>Launch</h3><p>Train the team, switch it on, and stay to look after it.</p></li>
+    </ol>
+  </section>
+
+  <!-- STATEMENT -->
+  <section class="statement" aria-label="Philosophy">
+    <div class="statement-inner">
+      <div class="statement-text reveal">
+        <blockquote><p>Good software isn’t just how it looks. It’s how it works for the people using it.</p></blockquote>
+        <p class="statement-sub">Radish Labs builds the software that does the copying.</p>
+      </div>
+      <img class="statement-art reveal" style="--d:120ms" src="assets/art-keys.webp" alt="Two black keyboard keys, C and V, on red" width="1180" height="845" loading="lazy" decoding="async">
     </div>
   </section>
 
   <section class="contact" id="contact" aria-labelledby="contact-title">
-    <div class="contact-bg">
-      <picture>
-        <source srcset="assets/beach.webp" type="image/webp">
-        <img src="assets/beach.jpg" alt="" width="1242" height="965" loading="lazy" decoding="async">
-      </picture>
-    </div>
     <div class="contact-inner">
       <h2 class="display" id="contact-title" data-split="chars">GET IN TOUCH</h2>
       <!-- contact-links -->
@@ -430,6 +354,7 @@
       <ul class="contact-meta">
         <li><a href="https://wa.me/62895710860502" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.4-4.2A8.4 8.4 0 1 1 8 19.3z"/><path d="M9 9.5c.3 2 2.2 4.2 4.6 4.9l1.2-1.1 1.7.9-.4 1.6c-3.6.2-7.6-3.6-7.5-7.3l1.6-.4.8 1.7z"/></svg> WhatsApp +62 895-7108-60502<span class="visually-hidden"> (opens in a new tab)</span></a></li>
         <li><a href="https://www.instagram.com/vincentbranch23/" target="_blank" rel="me noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg> Instagram @vincentbranch23<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        <li><a href="https://radishlabs.id/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg> radishlabs.id<span class="visually-hidden"> (opens in a new tab)</span></a></li>
         <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11.5a7 7 0 1 0-14 0C5 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg> Yogyakarta, Indonesia</span></li>
       </ul>
       <!-- /contact-links -->
@@ -439,10 +364,10 @@
 
 <footer class="site-footer" id="site-footer">
   <span>© <span id="year">2026</span> Branch Vincent</span>
-  <span>Websites, built with intent.</span>
+  <span>Co-founder, <a href="https://radishlabs.id/" target="_blank" rel="noopener">Radish Labs</a></span>
   <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
 </footer>
 
-<script type="module" src="./src/main.js"></script>
+<script type="module" src="./src/home.js"></script>
 </body>
 </html>

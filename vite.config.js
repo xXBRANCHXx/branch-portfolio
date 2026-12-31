@@ -6,6 +6,10 @@ const root = fileURLToPath(new URL('.', import.meta.url));
 
 // Every page is its own HTML entry: the home page, one page per case study, and the 404 page.
 const input = { main: `${root}index.html`, notFound: `${root}404.html` };
+// Sub pages: the full work list, About and Process.
+for (const page of ['work', 'about', 'process']) {
+  if (existsSync(`${root}${page}/index.html`)) input[`page-${page}`] = `${root}${page}/index.html`;
+}
 for (const slug of readdirSync(`${root}work`)) {
   if (existsSync(`${root}work/${slug}/index.html`)) input[`work-${slug}`] = `${root}work/${slug}/index.html`;
 }
@@ -37,7 +41,7 @@ export default defineConfig({
     rollupOptions: {
       input,
       // Code and styles shared by every page go in one "shared" file.
-      output: { manualChunks: (id) => (id.includes('/src/modules/') || id.endsWith('/src/style.css') ? 'shared' : undefined) },
+      output: { manualChunks: (id) => (id.includes('/src/modules/') ? 'shared' : undefined) },
     },
   },
 });

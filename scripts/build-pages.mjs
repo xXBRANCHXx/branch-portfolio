@@ -211,6 +211,7 @@ function tour(P, p) {
 }
 
 function gallery(P, p) {
+  if (!p.gallery || !p.gallery.length) return '';
   const items = p.gallery.map((g) => {
     if (g.type === 'video') {
       return `<figure class="g-item g-${g.size} wipe">
@@ -230,8 +231,7 @@ function gallery(P, p) {
     <div class="gallery-grid">
       ${items.join('\n      ')}
     </div>
-    <p class="gallery-caption reveal">${esc(p.galleryCaption)}</p>
-  </section>`;
+${p.galleryCaption ? `    <p class="gallery-caption reveal">${esc(p.galleryCaption)}</p>\n` : ''}  </section>`;
 }
 
 function casePage(p, i) {
@@ -400,6 +400,7 @@ writeFileSync(join(root, '404.html'), notFound());
 // Each page also names its main image, so the portrait can show up for an image search of the name.
 const urls = [
   { loc: site.url, image: `${site.url}assets/portrait.jpg` },
+  ...['work', 'about', 'process'].map((pg) => ({ loc: `${site.url}${pg}/`, image: `${site.url}assets/portrait.jpg` })),
   ...projects.map((p) => ({ loc: `${site.url}work/${p.slug}/`, image: `${site.url}assets/work/${p.slug}/cover.webp` })),
 ];
 writeFileSync(join(root, 'public', 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>

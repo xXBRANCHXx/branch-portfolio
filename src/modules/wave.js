@@ -18,7 +18,7 @@ function makeSprites(dpr) {
   const h = Math.ceil(px * 1.3);
   const baseline = Math.round(px * 1.05);
   const out = {};
-  for (const [key, colour] of [['base', '#f2f1ee'], ['hot', '#8fa9ff']]) {
+  for (const [key, colour] of [['base', '#f2f1ee'], ['hot', '#ff6b73']]) {
     for (const bit of ['0', '1']) {
       const c = document.createElement('canvas');
       c.width = w;
