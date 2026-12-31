@@ -72,7 +72,7 @@ export const projects = [
     year: '2026',
     role: 'Solo developer',
     scope: ['Commerce platform', 'Solo build'],
-    lede: 'A commerce platform for Indonesian sellers: one branded page and one link that goes straight to checkout. I designed and built it on my own.',
+    lede: 'A commerce platform for Indonesian sellers: one branded page and one link that goes straight to checkout. Designed and built by Branch alone, as its solo developer.',
     cover: { w: 819, h: 1024, alt: 'Two “form.” bottles, the demo brand used across Ezkart, in black and white' },
     brief: [
       'Small Indonesian businesses sell through Instagram bios, ads and WhatsApp chats, and usually stitch together separate tools for their page, payments, orders and shipping. Ezkart puts that into one flow: add a product, design its page without code, share one link.',
