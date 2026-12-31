@@ -1,0 +1,68 @@
+// Home page: hero entrance, scroll reveals, counting stats, header and progress bar, a light
+// parallax on the PORTFOLIO word and the portrait, and the page-to-page zoom into case studies.
+import { prepareCount, countUp } from './modules/count.js';
+import { initTransitions } from './modules/transitions.js';
+import { reducedMotion } from './modules/util.js';
+
+const root = document.documentElement;
+const year = document.getElementById('year');
+if (year) year.textContent = String(new Date().getFullYear());
+
+const motion = !root.classList.contains('no-motion') && !reducedMotion() && 'IntersectionObserver' in window && 'animate' in Element.prototype;
+root.classList.add('js-live', 'has-js');
+
+const hero = document.querySelector('.hero');
+
+try {
+  if (motion) {
+    root.classList.add('motion');
+    document.querySelectorAll('[data-count]').forEach(prepareCount);
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('is-in');
+        io.unobserve(entry.target);
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    document.querySelectorAll('.reveal, .steps').forEach((el) => io.observe(el));
+
+    // The hero plays once the display font is in, so the giant word never jumps.
+    const fonts = document.fonts && document.fonts.ready
+      ? Promise.race([document.fonts.ready, new Promise((r) => setTimeout(r, 900))])
+      : Promise.resolve();
+    fonts.then(() => requestAnimationFrame(() => {
+      hero.classList.add('is-in');
+      setTimeout(() => document.querySelectorAll('.stats [data-count]').forEach((el) => countUp(el, { duration: 1600 })), 1000);
+    }));
+  } else {
+    root.classList.remove('motion');
+    if (hero) hero.classList.add('is-in');
+  }
+} catch (err) {
+  root.classList.remove('motion');
+  console.error(err);
+}
+
+// Header turns solid once the page scrolls; the thin red bar shows how far down you are.
+const header = document.getElementById('site-header');
+const progress = document.querySelector('.progress');
+const word = hero && hero.querySelector('.hero-word');
+const photo = hero && hero.querySelector('.hero-photo');
+let ticking = false;
+const onScroll = () => {
+  ticking = false;
+  const y = window.scrollY;
+  const max = document.documentElement.scrollHeight - window.innerHeight;
+  if (header) header.classList.toggle('is-solid', y > 24);
+  if (progress) progress.style.setProperty('--progress', max > 0 ? (y / max).toFixed(4) : 0);
+  if (root.classList.contains('motion') && hero && y < hero.offsetHeight * 1.2) {
+    if (word) word.style.translate = `0 ${(y * 0.28).toFixed(1)}px`;
+    if (photo) photo.style.translate = `0 ${(y * 0.1).toFixed(1)}px`;
+  }
+};
+window.addEventListener('scroll', () => {
+  if (!ticking) { ticking = true; requestAnimationFrame(onScroll); }
+}, { passive: true });
+onScroll();
+
+initTransitions();

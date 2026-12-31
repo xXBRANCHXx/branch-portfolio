@@ -14,11 +14,11 @@
   --paper-ink: #0a0a0b;
   --paper-muted: #3a3a3a;
   --paper-line: #cfcfca;
-  --paper-accent: #1f4fd8;
-  --accent: #3d6bff;
-  --accent-strong: #3866f5;
+  --paper-accent: #c8000f;
+  --accent: #ff2a36;
+  --accent-strong: #de0112;
   --accent-ink: #ffffff;
-  --focus: #8fa9ff;
+  --focus: #ff6b73;
   --gutter: clamp(16px, 5vw, 64px);
   --max: 1440px;
   --header-h: 76px;
