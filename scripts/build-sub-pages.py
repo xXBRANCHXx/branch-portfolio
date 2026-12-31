@@ -114,8 +114,8 @@ page('work','Work · Branch Vincent','Websites, products and software by Branch 
       <h1 class="page-title" id="page-title">Work</h1>
       <p class="page-lead">Five Indonesian brands, from a zero-calorie syrup to a commerce platform. Each one started with a website and most grew into the software the business runs on.</p>
     </div>
-    <div class="page-art reveal"><div class="tex tex-page" aria-hidden="true">
-      <span class="tex-media"><img src="assets/laptop.webp" alt="" width="712" height="872" decoding="async" style="object-position:40% 40%"></span>
+    <div class="page-art reveal"><div class="tex tex-page tex-bw" aria-hidden="true">
+      <span class="tex-media"><img class="bw-lite" src="assets/laptop.webp" alt="" width="712" height="872" decoding="async" style="object-position:40% 40%"></span>
       <span class="tex-label">01 / WORK</span>
       <span class="tex-block"><span class="tex-num">01</span></span>
     </div></div>
@@ -143,8 +143,8 @@ page('about','About · Branch Vincent','Branch Vincent is a designer and softwar
       <h1 class="page-title" id="page-title">About</h1>
       <p class="page-lead">Branch Vincent is a designer and software developer in Yogyakarta, Indonesia, and co-founder of the software studio Radish Labs. He learned to build software the practical way: as the only person in marketing, every landing page he wanted to advertise was one he had to build himself.</p>
     </div>
-    <div class="page-art reveal"><div class="tex tex-page" aria-hidden="true">
-      <span class="tex-media"><img src="assets/portrait.webp" alt="" width="1080" height="1350" decoding="async" style="object-position:50% 25%"></span>
+    <div class="page-art reveal"><div class="tex tex-page tex-bw" aria-hidden="true">
+      <span class="tex-media"><img class="bw-lite" src="assets/portrait.webp" alt="" width="1080" height="1350" decoding="async" style="object-position:50% 25%"></span>
       <span class="tex-label">02 / ABOUT</span>
       <span class="tex-block"><span class="tex-num">02</span></span>
     </div></div>
@@ -216,8 +216,8 @@ page('process','Process · Branch Vincent','How Branch Vincent and Radish Labs t
       <h1 class="page-title" id="page-title">Process</h1>
       <p class="page-lead">Every project runs in the same five steps. It starts by sitting with the team to see where the hours go, and the people who map the work are the ones who build it.</p>
     </div>
-    <div class="page-art reveal"><div class="tex tex-page" aria-hidden="true">
-      <span class="tex-media"><img src="assets/origami-paper.webp" alt="" width="1162" height="1135" decoding="async" style="object-position:50% 40%"></span>
+    <div class="page-art reveal"><div class="tex tex-page tex-bw" aria-hidden="true">
+      <span class="tex-media"><img src="assets/origami-paper.webp" alt="" width="1162" height="1135" decoding="async" style="object-position:100% 40%"></span>
       <span class="tex-label">03 / PROCESS</span>
       <span class="tex-block"><span class="tex-num">03</span></span>
     </div></div>

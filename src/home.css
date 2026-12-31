@@ -368,6 +368,7 @@ svg { flex: none; }
 @media (max-width: 760px) { .texs .tex-word { font-size: 110px; } }
 .tex-bw .tex-media { background: #111; }
 .tex-bw .tex-media img { mix-blend-mode: normal; filter: grayscale(1) contrast(1.15) brightness(.42); }
+.tex-bw .tex-media img.bw-lite { filter: grayscale(1) contrast(1.1) brightness(.9); }
 .tex-mono .tex-media { background: #111; }
 .tex-mono .tex-media img { mix-blend-mode: normal; filter: grayscale(1) contrast(1.1) brightness(.85); }
 .tex-mono::before { display: none; }
