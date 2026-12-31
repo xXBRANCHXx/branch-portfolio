@@ -52,8 +52,10 @@ svg { flex: none; }
 /* ---------- Hero ---------- */
 .hero { position: relative; min-height: min(100svh, 980px); min-height: max(680px, min(100svh, 980px)); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: end; padding: 120px var(--gutter) 56px; isolation: isolate; border-bottom: 1px solid var(--line); overflow: hidden; }
 .hero-word { position: absolute; z-index: -2; left: 50%; top: clamp(70px, 9vh, 110px); transform: translateX(-50%); display: flex; font-family: var(--display); font-size: clamp(260px, 41vw, 700px); line-height: .8; letter-spacing: -.005em; white-space: nowrap; user-select: none;
-  background: linear-gradient(180deg, #ef1a2a 0%, var(--red) 38%, #6d0009 78%, rgba(10, 10, 11, 0) 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.hero-word span { display: block; }
+  color: transparent; }
+/* The gradient sits on each letter, not the word, so the letters can move on their own (a clipped
+   gradient on the parent keeps painting the text where it ends up, hiding the rise). */
+.hero-word span { display: block; background: linear-gradient(180deg, #ef1a2a 0%, var(--red) 38%, #6d0009 78%, rgba(10, 10, 11, 0) 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .hero-photo { position: absolute; z-index: -1; left: 50%; bottom: 0; width: min(46vw, 720px); transform: translateX(-46%); pointer-events: none; }
 .hero-photo img { width: 100%; filter: brightness(1); }
 .hero-left { max-width: 420px; position: relative; }
