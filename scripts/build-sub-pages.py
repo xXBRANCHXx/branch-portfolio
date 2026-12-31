@@ -114,8 +114,8 @@ page('work','Work · Branch Vincent','Websites, products and software by Branch 
       <h1 class="page-title" id="page-title">Work</h1>
       <p class="page-lead">Five Indonesian brands, from a zero-calorie syrup to a commerce platform. Each one started with a website and most grew into the software the business runs on.</p>
     </div>
-    <div class="page-art reveal"><div class="tex tex-page tex-plain" aria-hidden="true">
-      <span class="tex-word">FIVE<br>BRANDS</span>
+    <div class="page-art reveal"><div class="tex tex-page" aria-hidden="true">
+      <span class="tex-media"><img src="assets/laptop.webp" alt="" width="712" height="872" decoding="async" style="object-position:40% 40%"></span>
       <span class="tex-label">01 / WORK</span>
       <span class="tex-block"><span class="tex-num">01</span></span>
     </div></div>
