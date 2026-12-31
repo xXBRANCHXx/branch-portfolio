@@ -263,7 +263,7 @@ svg { flex: none; }
 /* Textured red duotone panels */
 .block-lead { max-width: 62ch; color: #cfcfcf; font-size: 17px; margin: 0 0 36px; }
 .texs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-.tex { position: relative; display: block; aspect-ratio: 4 / 5; overflow: hidden; isolation: isolate; color: #fff; text-decoration: none; background: #e0141c; }
+.tex { position: relative; display: block; clip-path: inset(0); aspect-ratio: 4 / 5; overflow: hidden; isolation: isolate; color: #fff; text-decoration: none; background: #e0141c; }
 .tex-media { position: absolute; inset: 0; z-index: -2; background: #e3121b; }
 .tex-media img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.25) brightness(1.05); mix-blend-mode: multiply; transition: transform 1.2s var(--ease-out); }
 .tex::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: .7; mix-blend-mode: overlay;
@@ -271,7 +271,7 @@ svg { flex: none; }
 .tex::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(180deg, rgba(10,10,11,.0) 40%, rgba(10,10,11,.35)); }
 .tex:hover .tex-media img { transform: scale(1.04); }
 .tex-label { position: absolute; top: 18px; left: 20px; font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 13px; letter-spacing: .06em; color: #fff; }
-.tex-block { position: absolute; right: 0; bottom: 0; width: 52%; height: 62%; background: var(--bg); clip-path: polygon(38% 0, 100% 0, 100% 100%, 0 100%, 0 24%, 38% 24%); display: flex; align-items: flex-end; justify-content: flex-end; overflow: hidden; }
+.tex-block { position: absolute; right: -2px; bottom: -2px; width: 52%; height: 62%; background: var(--bg); clip-path: polygon(38% 0, 100% 0, 100% 100%, 0 100%, 0 24%, 38% 24%); display: flex; align-items: flex-end; justify-content: flex-end; overflow: hidden; }
 .tex-num { font-family: var(--display); font-size: clamp(150px, 15vw, 260px); line-height: .78; color: #232326; margin: 0 -.02em -.04em 0; transition: color .4s; }
 .tex:hover .tex-num { color: #2e2e32; }
 .tex-copy { position: absolute; left: 20px; bottom: 20px; width: calc(48% - 48px); display: flex; flex-direction: column; gap: 8px; }
