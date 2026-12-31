@@ -56,13 +56,8 @@ export const projects = [
       { value: 2, label: 'Languages' },
       { value: 3, label: 'Sitemaps that update themselves' },
     ],
-    gallery: [
-      { type: 'img', file: 'fruit', w: 1080, h: 1080, size: 'third', alt: 'ZERO Strawberry, Mango and Lychee syrup bottles with fresh fruit on concrete' },
-      { type: 'img', file: 'drops', w: 1080, h: 1080, size: 'third', alt: 'A ZERO Drops Plain bottle with its dropper raised, on black' },
-      { type: 'img', file: 'maple', w: 1080, h: 1080, size: 'third', alt: 'ZERO maple topping pouring off a spoon, captioned “Authentic Texture”' },
-    ],
-    galleryCaption: 'Product photography used across the site.',
-    stack: ['Vite', 'Vanilla JavaScript', 'Lenis', 'PHP', 'Duitku', 'Biteship', 'WhatsApp ordering', 'Playwright', 'JSON-LD'],
+    gallery: [],
+    stack: ['Vite', 'Lenis', 'PHP', 'Duitku', 'Biteship', 'WhatsApp ordering', 'Playwright', 'JSON-LD'],
   },
   {
     slug: 'ezkart',
@@ -104,7 +99,7 @@ export const projects = [
       { type: 'img', file: 'one-link', w: 1440, h: 900, size: 'half', alt: 'A frame from the film: “One link. All yours.” next to a published “form.” product page' },
     ],
     galleryCaption: 'The 15-second product film and its demo brand, “form.”',
-    stack: ['HTML and CSS', 'Vanilla JavaScript', 'PHP 8', 'Midtrans', 'Biteship', 'Leaflet', 'Playwright', 'FFmpeg', 'axe'],
+    stack: ['HTML and CSS', 'PHP 8', 'Midtrans', 'Biteship', 'Leaflet', 'Playwright', 'FFmpeg', 'axe'],
   },
   {
     slug: 'easy-solutions',
@@ -149,7 +144,7 @@ export const projects = [
       ] },
     ],
     galleryCaption: 'The hero illustration and the three product brands the site introduces.',
-    stack: ['Node.js', 'Vanilla JavaScript', 'Hand-written CSS', 'Playwright', 'axe', 'GitHub Actions'],
+    stack: ['Node.js', 'Hand-written CSS', 'Playwright', 'axe', 'GitHub Actions'],
   },
   {
     slug: 'jenang-gemi',
@@ -190,8 +185,7 @@ export const projects = [
       { type: 'img', file: 'bowls', w: 1080, h: 1080, size: 'half', alt: 'Four bowls of Jenang Gemi porridge, one per flavor, on a wooden board' },
       { type: 'img', file: 'jamu', w: 1080, h: 1080, size: 'half', alt: 'A glass mug of orange turmeric Jamu Gemi with turmeric, arrowroot powder and palm sugar' },
     ],
-    galleryCaption: 'Product imagery used across the site.',
-    stack: ['Vite', 'Vanilla JavaScript', 'PHP', 'MySQL', 'WhatsApp Business API', 'JSON-LD'],
+    stack: ['Vite', 'PHP', 'MySQL', 'WhatsApp Business API', 'JSON-LD'],
   },
   {
     slug: 'royal-syrup',

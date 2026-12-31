@@ -211,6 +211,7 @@ function tour(P, p) {
 }
 
 function gallery(P, p) {
+  if (!p.gallery || !p.gallery.length) return '';
   const items = p.gallery.map((g) => {
     if (g.type === 'video') {
       return `<figure class="g-item g-${g.size} wipe">
@@ -230,8 +231,7 @@ function gallery(P, p) {
     <div class="gallery-grid">
       ${items.join('\n      ')}
     </div>
-    <p class="gallery-caption reveal">${esc(p.galleryCaption)}</p>
-  </section>`;
+${p.galleryCaption ? `    <p class="gallery-caption reveal">${esc(p.galleryCaption)}</p>\n` : ''}  </section>`;
 }
 
 function casePage(p, i) {
