@@ -266,8 +266,7 @@ svg { flex: none; }
 .tex { position: relative; display: block; clip-path: inset(0); aspect-ratio: 4 / 5; overflow: hidden; isolation: isolate; color: #fff; text-decoration: none; background: #e0141c; }
 .tex-media { position: absolute; inset: 0; z-index: -2; background: #e3121b; }
 .tex-media img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(.8) brightness(1.12); mix-blend-mode: multiply; transition: transform 1.2s var(--ease-out); }
-.tex::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: .7; mix-blend-mode: overlay;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 1.6 -.3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.tex::before { content: none; }
 .tex::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(180deg, rgba(0,0,0,0) 38%, rgba(0,0,0,.35) 62%, rgba(0,0,0,.82)); }
 .tex-media::after { content: ""; position: absolute; inset: 0; pointer-events: none; -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); -webkit-mask-image: linear-gradient(180deg, transparent 45%, #000 88%); mask-image: linear-gradient(180deg, transparent 45%, #000 88%); }
 .tex:hover .tex-media img { transform: scale(1.04); }
